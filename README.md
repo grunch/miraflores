@@ -23,10 +23,11 @@ Si trabajan varios agentes (Claude, Codex, Gemini…) en paralelo, deben seguir 
 
 ## Visores
 
-`vite.config.js` compila diez páginas. La portada (`index.html`) enlaza al resto.
+`vite.config.js` compila once páginas. La portada (`index.html`) enlaza al resto.
 
 | Página | Estudio | Épocas | Validación (puerto por defecto) |
 |---|---|---|---|
+| `/plaza-bolivar.html` | Plaza Mayor / Plaza Bolívar | 1772, 1843, 1889, 1911, 1936 | `scripts/validar-plaza-bolivar.mjs` (5183) |
 | `/` (`index.html`) | Palacio de Miraflores (ca. 1911) y Santísima Trinidad / Panteón Nacional | 1772, 1843, 1889, 1911, 1936 | `npm run validar:visor` (5174) |
 | `/casa-amarilla.html` | Casa Amarilla | 1772–1936 | `scripts/validar-casa-amarilla.mjs` (5174) |
 | `/capitolio.html` | Convento de las Concepciones / Palacio Federal Legislativo | 1772–1958+ | `scripts/validar-capitolio.mjs` (5175) |
@@ -43,6 +44,12 @@ Por ejemplo, para validar San Francisco: `npm run dev -- --port 5176` y, en otra
 Los visores ofrecen, en general, perspectiva, fachada, planta y vistas cercanas o de patio; ocultación de cubiertas; detalle `estudio`/`ciudad`, y exportación GLB. Los GLB y las capturas son material de revisión, en `entregables/` (o `docs/capturas/` en El Silencio). Caracas genera la geometría en tiempo de ejecución y no carga esos GLB.
 
 ## Estudios
+
+### Plaza Mayor / Plaza Bolívar
+
+`src/plaza-bolivar.js` (`crearPlazaBolivar({anio, nivelDetalle})`) y `src/plaza-bolivar-datos.js`. Mercado con arcadas para 1772 y 1843; jardín de doble cruz, monumento ecuestre y mobiliario para 1889, 1911 y 1936. Visor con planta, detalle, capas y exportación GLB.
+- [Investigación histórica y límites](docs/plaza-bolivar-investigacion.md) · [Guía de integración](docs/integracion-caracas-plaza-bolivar.md)
+- Renders propios y cinco GLB: `entregables/plaza-bolivar/`. Integración pendiente; requiere adaptación de materiales, relieve y colisiones.
 
 ### Palacio de Miraflores
 
