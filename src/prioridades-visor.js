@@ -13,7 +13,7 @@ const piso=new T.Mesh(new T.PlaneGeometry(3000,3000),new T.MeshStandardMaterial(
 const dibujar=()=>render.render(escena,camara);control.addEventListener('change',dibujar);
 let modelo,anio=1911,id='metropolitano',vistaActual='perspectiva';
 for(const [k,f] of Object.entries(CATALOGO_PATRIMONIO))$('#edificio').add(new Option(f.nombre,k));
-function vista(nombre){vistaActual=nombre;const r=modelo.ficha.radioVista;const vistas={perspectiva:[-r*1.65,r*1.35,r*2],frente:[0,r*.28,r*2.7],planta:[0,r*3,.01],patio:[r*.3,r*.75,r*.6]};camara.position.set(...vistas[nombre]);control.target.set(0,nombre==='frente'?6:1.5,0);control.update();dibujar();}
+function vista(nombre){vistaActual=nombre;const extension=new T.Box3().setFromObject(modelo.edificio).getSize(new T.Vector3());const r=Math.min(modelo.ficha.radioVista,Math.max(30,extension.length()*.55));control.maxDistance=Math.max(850,r*5);camara.far=Math.max(3000,r*8);camara.updateProjectionMatrix();const vistas={perspectiva:[-r*1.65,r*1.35,r*2],frente:[0,r*.28,r*2.7],planta:[0,r*3,.01],patio:[r*.3,r*.75,r*.6]};camara.position.set(...vistas[nombre]);control.target.set(0,nombre==='frente'?6:1.5,0);control.update();dibujar();}
 function eliminar(){if(!modelo)return;escena.remove(modelo.edificio);const geos=new Set(),mats=new Set();modelo.edificio.traverse(o=>{if(o.geometry)geos.add(o.geometry);if(o.material)mats.add(o.material);});geos.forEach(g=>g.dispose());mats.forEach(m=>m.dispose());}
 function cambiar(reencuadrar=false){
  eliminar();modelo=crearPatrimonio({id,anio,nivelDetalle:$('#detalle').value});escena.add(modelo.edificio);modelo.cubiertas.visible=$('#techos').checked;

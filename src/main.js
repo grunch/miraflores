@@ -28,6 +28,7 @@ function cambiarEdificio(){
  if(!palacioAnteriorDisponible||anteriorPanteon!==esPanteon){control.target.set(0,esPanteon?10:5,0);camara.position.set(...(esPanteon?[70,49,95]:vistas.perspectiva));}
  control.update();dibujar();
  window.estudio={escena,palacio,render};
+ history.replaceState(null,'',`?edificio=${esPanteon?'panteon':'miraflores'}&anio=${esPanteon?anio:1911}`);
 }
 
 const suelo=new THREE.Mesh(new THREE.PlaneGeometry(2000,2000),new THREE.MeshStandardMaterial({color:0xd4d1c4,roughness:1}));suelo.rotation.x=-Math.PI/2;suelo.position.y=-.02;suelo.receiveShadow=true;escena.add(suelo);
@@ -41,6 +42,9 @@ window.addEventListener('resize',()=>{ajustarVisor();dibujar();});
 document.querySelector('#exportar').onclick=async()=>{const b=document.querySelector('#exportar');b.disabled=true;try{const datos=await new GLTFExporter().parseAsync(palacio,{binary:true,onlyVisible:true});const url=URL.createObjectURL(new Blob([datos],{type:'model/gltf-binary'}));const a=document.createElement('a');a.href=url;a.download=palacio.userData.id==='panteon'?`${palacio.userData.etapa}-${palacio.userData.anio}.glb`:'palacio-miraflores.glb';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}finally{b.disabled=false;}};
 document.querySelector("#edificio").onchange=cambiarEdificio;
 document.querySelector("#epoca").onchange=cambiarEdificio;
+const params=new URLSearchParams(location.search);
+if(['panteon','miraflores'].includes(params.get('edificio')))document.querySelector('#edificio').value=params.get('edificio');
+if([...document.querySelector('#epoca').options].some(o=>o.value===params.get('anio')))document.querySelector('#epoca').value=params.get('anio');
 cambiarEdificio();
 
 function ajustarVisor(){const ancho=innerWidth,alto=innerWidth<=650?Math.max(240,innerHeight-420):innerHeight;render.setSize(ancho,alto);camara.aspect=ancho/alto;camara.zoom=Math.min(1,camara.aspect/.95);camara.updateProjectionMatrix();}

@@ -68,7 +68,7 @@ try {
   // Comprobar continuidad de estudios anteriores
   await page.goto(`${baseUrl}/casa-amarilla.html`);
   await page.waitForFunction(() => window.estudioCasa?.edificio);
-  await page.goto(`${baseUrl}/`);
+  await page.goto(`${baseUrl}/palacio-miraflores.html`);
   await page.waitForFunction(() => window.estudio?.palacio);
 
   assert.deepEqual(errores, []);

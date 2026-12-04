@@ -23,12 +23,13 @@ Si trabajan varios agentes (Claude, Codex, Gemini…) en paralelo, deben seguir 
 
 ## Visores
 
-`vite.config.js` compila once páginas. La portada (`index.html`) enlaza al resto.
+`vite.config.js` compila doce páginas. La portada (`index.html`) es el catálogo completo: 27 accesos directos, búsqueda por nombre y enlaces a una época modelada de cada conjunto. Congreso Nacional también aparece como Capitolio; La Rotunda abre en 1911. Miraflores y Panteón tienen su visor en `palacio-miraflores.html`.
 
 | Página | Estudio | Épocas | Validación (puerto por defecto) |
 |---|---|---|---|
 | `/plaza-bolivar.html` | Plaza Mayor / Plaza Bolívar | 1772, 1843, 1889, 1911, 1936 | `scripts/validar-plaza-bolivar.mjs` (5183) |
-| `/` (`index.html`) | Palacio de Miraflores (ca. 1911) y Santísima Trinidad / Panteón Nacional | 1772, 1843, 1889, 1911, 1936 | `npm run validar:visor` (5174) |
+| `/` (`index.html`) | Catálogo completo y buscador | — | `scripts/validar-catalogo.mjs` (5184) |
+| `/palacio-miraflores.html` | Palacio de Miraflores (ca. 1911) y Santísima Trinidad / Panteón Nacional | 1772, 1843, 1889, 1911, 1936 | `npm run validar:visor` (5174) |
 | `/casa-amarilla.html` | Casa Amarilla | 1772–1936 | `scripts/validar-casa-amarilla.mjs` (5174) |
 | `/capitolio.html` | Convento de las Concepciones / Palacio Federal Legislativo | 1772–1958+ | `scripts/validar-capitolio.mjs` (5175) |
 | `/palacio-arzobispal.html` | Palacio Arzobispal | 1772–1936 y comparación de 2025 | `scripts/validar-palacio-arzobispal.mjs` (5176) |
@@ -36,7 +37,7 @@ Si trabajan varios agentes (Claude, Codex, Gemini…) en paralelo, deben seguir 
 | `/teatro-municipal.html` | Teatro Municipal | 1881, 1889, 1911, 1936 | `npm test` |
 | `/el-silencio.html` | Reurbanización El Silencio | 1945 | `npm test` |
 | `/manzana-colonial.html` | Generador de manzanas coloniales | — | `scripts/validar-manzana.mjs`, `scripts/validar-manzana-edificios.mjs` (5178) |
-| `/prioridades.html` | Patrimonio prioritario (diez estudios) | seis épocas | `scripts/validar-prioridades.mjs` (5182) |
+| `/prioridades.html` | Patrimonio prioritario (once estudios) | seis épocas | `scripts/validar-prioridades.mjs` (5182) |
 | `/puentes-guaire.html` | Puentes del Guaire (siete estructuras) | seis épocas | `scripts/validar-puentes.mjs` (5182) |
 
 Por ejemplo, para validar San Francisco: `npm run dev -- --port 5176` y, en otra terminal, `node scripts/validar-san-francisco.mjs`.
@@ -109,7 +110,7 @@ Los materiales todavía no implementan los shaders de época, tinta o elevación
 
 ### Patrimonio prioritario
 
-`src/patrimonio-prioritario.js` y `src/patrimonio-prioritario-datos.js`, con módulos propios para templos, San Agustín, Hijos de Dios, Cementerio del Sur, La Concordia y Hospital Vargas, sobre el taller común `src/patrimonio-geometria.js`. Diez estudios: Santa Rosalía, San Juan, San José, San Agustín, Circo Metropolitano, Nuevo Circo, La Rotunda / Plaza La Concordia, Hijos de Dios, Cementerio General del Sur y Hospital Vargas. Un estado `presente: null` indica incertidumbre, no ausencia.
+`src/patrimonio-prioritario.js` y `src/patrimonio-prioritario-datos.js`, con módulos propios para templos, San Agustín, Hijos de Dios, Cementerio del Sur, La Concordia y Hospital Vargas, sobre el taller común `src/patrimonio-geometria.js`. Once estudios: Santa Rosalía, San Juan, San José, San Agustín, Circo Metropolitano, Nuevo Circo, La Rotunda / Plaza La Concordia, Hijos de Dios, Cementerio General del Sur y Hospital Vargas. Un estado `presente: null` indica incertidumbre, no ausencia.
 - [Catálogo, evidencia y límites](docs/prioridades/README.md) · [Guía de instalación](docs/integracion-caracas-prioridades.md)
 - `node scripts/documentar-prioridades.mjs` generó las fichas iniciales, que luego se editaron a mano: volver a ejecutarlo las sobrescribe
 - Entregables en `entregables/prioridades/` y en las carpetas por edificio

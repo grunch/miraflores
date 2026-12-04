@@ -3,3 +3,5 @@ select{font:inherit;font-size:12px;padding:9px;border:1px solid #bdc0b3;border-r
 @media(max-width:650px){#visor{position:absolute;top:140px;left:0}aside{left:12px;right:12px;bottom:45px;max-height:245px;display:grid;grid-template-columns:1fr 1fr;gap:5px}aside>label[for]{display:none}aside select{width:100%;max-width:none}aside button{padding:7px}#exportar{margin:0}footer{font-size:9px;line-height:1.4;bottom:7px;max-width:360px}}
 
 #referencia{pointer-events:auto;color:#45614b;font-size:11px;text-underline-offset:3px} [hidden]{display:none!important}
+
+header a{pointer-events:auto}.volver{display:inline-block;margin-bottom:14px;color:#34533f;font-size:13px}a:focus-visible{outline:2px solid #456f55;outline-offset:4px}

@@ -1,0 +1,275 @@
+{
+  "errores": [],
+  "resultados": [
+    {
+      "id": "miraflores",
+      "url": "http://localhost:5184/palacio-miraflores.html?edificio=miraflores&anio=1911",
+      "key": "estudio",
+      "mallas": 2163,
+      "triangulos": 201434,
+      "ancho": 1440,
+      "alto": 950,
+      "ausente": false
+    },
+    {
+      "id": "panteon",
+      "url": "http://localhost:5184/palacio-miraflores.html?edificio=panteon&anio=1936",
+      "key": "estudio",
+      "mallas": 62,
+      "triangulos": 61042,
+      "ancho": 1440,
+      "alto": 950,
+      "ausente": false
+    },
+    {
+      "id": "casa-amarilla",
+      "url": "http://localhost:5184/casa-amarilla.html?anio=1889",
+      "key": "estudioCasa",
+      "mallas": 75,
+      "triangulos": 378046,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "capitolio",
+      "url": "http://localhost:5184/capitolio.html?anio=1911",
+      "key": "estudioCapitolio",
+      "mallas": 29,
+      "triangulos": 160114,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "arzobispal",
+      "url": "http://localhost:5184/palacio-arzobispal.html?anio=1889",
+      "key": "estudioArzobispal",
+      "mallas": 62,
+      "triangulos": 176050,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "san-francisco",
+      "url": "http://localhost:5184/san-francisco.html?anio=1889",
+      "key": "estudioSanFrancisco",
+      "mallas": 20,
+      "triangulos": 31470,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "teatro",
+      "url": "http://localhost:5184/teatro-municipal.html?anio=1889",
+      "key": "estudioTeatro",
+      "mallas": 989,
+      "triangulos": 124176,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "plaza-bolivar",
+      "url": "http://localhost:5184/plaza-bolivar.html?anio=1889",
+      "key": "estudioPlaza",
+      "mallas": 24,
+      "triangulos": 297570,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "el-silencio",
+      "url": "http://localhost:5184/el-silencio.html",
+      "key": "estudioSilencio",
+      "mallas": 264,
+      "triangulos": 851266,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "manzanas",
+      "url": "http://localhost:5184/manzana-colonial.html?version=4&cantidadCasas=16&semilla=caracas-1772-01&lados=96%2C96%2C96%2C96&angulos=90%2C90%2C90%2C90&vegetacion=0.65&detalle=estudio",
+      "key": "estudioManzana",
+      "mallas": 61,
+      "triangulos": 325508,
+      "ancho": 1110,
+      "alto": 885,
+      "ausente": false
+    },
+    {
+      "id": "santa-rosalia",
+      "url": "http://localhost:5184/prioridades.html?edificio=santa-rosalia&anio=1911&detalle=ciudad",
+      "key": "estudioPrioridades",
+      "mallas": 9,
+      "triangulos": 20546,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "san-juan",
+      "url": "http://localhost:5184/prioridades.html?edificio=san-juan&anio=1911&detalle=ciudad",
+      "key": "estudioPrioridades",
+      "mallas": 11,
+      "triangulos": 15288,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "san-jose",
+      "url": "http://localhost:5184/prioridades.html?edificio=san-jose&anio=1911&detalle=ciudad",
+      "key": "estudioPrioridades",
+      "mallas": 9,
+      "triangulos": 13774,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "san-agustin",
+      "url": "http://localhost:5184/prioridades.html?edificio=san-agustin&anio=1936&detalle=ciudad",
+      "key": "estudioPrioridades",
+      "mallas": 10,
+      "triangulos": 25646,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "metropolitano",
+      "url": "http://localhost:5184/prioridades.html?edificio=metropolitano&anio=1911&detalle=ciudad",
+      "key": "estudioPrioridades",
+      "mallas": 10,
+      "triangulos": 25338,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "nuevo-circo",
+      "url": "http://localhost:5184/prioridades.html?edificio=nuevo-circo&anio=1936&detalle=ciudad",
+      "key": "estudioPrioridades",
+      "mallas": 10,
+      "triangulos": 55750,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "concordia",
+      "url": "http://localhost:5184/prioridades.html?edificio=concordia&anio=1946&detalle=ciudad",
+      "key": "estudioPrioridades",
+      "mallas": 9,
+      "triangulos": 9050,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "rotunda",
+      "url": "http://localhost:5184/prioridades.html?edificio=rotunda&anio=1911&detalle=ciudad",
+      "key": "estudioPrioridades",
+      "mallas": 8,
+      "triangulos": 46378,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "hijos-dios",
+      "url": "http://localhost:5184/prioridades.html?edificio=hijos-dios&anio=1911&detalle=ciudad",
+      "key": "estudioPrioridades",
+      "mallas": 7,
+      "triangulos": 9758,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "cementerio-sur",
+      "url": "http://localhost:5184/prioridades.html?edificio=cementerio-sur&anio=1911&detalle=ciudad",
+      "key": "estudioPrioridades",
+      "mallas": 6,
+      "triangulos": 2535,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "hospital-vargas",
+      "url": "http://localhost:5184/prioridades.html?edificio=hospital-vargas&anio=1911&detalle=ciudad",
+      "key": "estudioPrioridades",
+      "mallas": 8,
+      "triangulos": 24082,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "puente-sucre",
+      "url": "http://localhost:5184/puentes-guaire.html?edificio=sucre&anio=1911&detalle=ciudad",
+      "key": "estudioPuentes",
+      "mallas": 4,
+      "triangulos": 6434,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "puente-hierro",
+      "url": "http://localhost:5184/puentes-guaire.html?edificio=hierro&anio=1889&detalle=ciudad",
+      "key": "estudioPuentes",
+      "mallas": 5,
+      "triangulos": 13370,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "puente-dolores",
+      "url": "http://localhost:5184/puentes-guaire.html?edificio=dolores&anio=1911&detalle=ciudad",
+      "key": "estudioPuentes",
+      "mallas": 4,
+      "triangulos": 7994,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "puente-restaurador",
+      "url": "http://localhost:5184/puentes-guaire.html?edificio=restaurador&anio=1911&detalle=ciudad",
+      "key": "estudioPuentes",
+      "mallas": 5,
+      "triangulos": 21146,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "puente-diciembre",
+      "url": "http://localhost:5184/puentes-guaire.html?edificio=diciembre&anio=1911&detalle=ciudad",
+      "key": "estudioPuentes",
+      "mallas": 5,
+      "triangulos": 7274,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    },
+    {
+      "id": "puente-ayacucho",
+      "url": "http://localhost:5184/puentes-guaire.html?edificio=ayacucho&anio=1936&detalle=ciudad",
+      "key": "estudioPuentes",
+      "mallas": 6,
+      "triangulos": 19826,
+      "ancho": 1120,
+      "alto": 850,
+      "ausente": false
+    }
+  ]
+}

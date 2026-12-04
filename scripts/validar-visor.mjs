@@ -4,7 +4,7 @@ const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
 try {
  const page=await browser.newPage({viewport:{width:1440,height:1000}}),errors=[];
  page.on('pageerror',e=>errors.push(e.message));
- await page.goto(process.env.VISOR_URL??'http://localhost:5174');
+ await page.goto(process.env.VISOR_URL??'http://localhost:5174/palacio-miraflores.html');
  await page.waitForFunction(()=>window.estudio?.palacio);
  await mkdir('entregables',{recursive:true});
  for(const year of ['1843','1889','1911','1936']){

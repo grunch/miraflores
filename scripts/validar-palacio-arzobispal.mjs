@@ -25,7 +25,7 @@ try{
   await page.check('#techos');await page.click('[data-vista="perspectiva"]');await page.setViewportSize({width:390,height:844});
   await page.waitForFunction(()=>document.documentElement.scrollWidth<=innerWidth);
   await page.screenshot({path:'entregables/palacio-arzobispal/movil.png',fullPage:true});
-  await page.goto((process.env.VISOR_URL??'http://localhost:5176')+'/');await page.waitForFunction(()=>window.estudio?.palacio);
+  await page.goto((process.env.VISOR_URL??'http://localhost:5176')+'/palacio-miraflores.html');await page.waitForFunction(()=>window.estudio?.palacio);
   assert.equal(await page.locator('#edificio').inputValue(),'panteon');
   await page.selectOption('#edificio','miraflores');assert.equal(await page.locator('h1').textContent(),'Palacio de Miraflores');
   assert.deepEqual(errores,[]);console.log('Épocas, cubiertas, GLB, móvil y estudios anteriores: correctos.');
