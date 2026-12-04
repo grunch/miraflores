@@ -110,6 +110,8 @@ const vistas = {
   norte: { pos: [44, 21, -134], target: [0, 13, -42] },
   // Fachada Sur (Palacio Legislativo frente a Av. Universidad o Huerta conventual)
   sur: { pos: [-34, 21, 138], target: [0, 9, 42] },
+  este: { pos: [155, 48, 4], target: [0, 5, 0] },
+  oeste: { pos: [-155, 48, 4], target: [0, 5, 0] },
   // Interior del patio mirando al norte hacia la escalinata curva y la cúpula (73f1ad4b...jpg) o claustro
   patio: { pos: [2, 16, 36], target: [0, 12, -40] },
   // Planta cenital completa de la manzana 92 × 108 m

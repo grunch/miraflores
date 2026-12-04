@@ -255,3 +255,7 @@ Para futuros edificios (como **Casa Amarilla**, **Palacio de las Academias / Con
 3. **No trasladar reformas modernas a los cortes 1772–1936:** si existen fotografías actuales como referencia de volumen, crear una etapa `HITO` aparte en el visor de `miraflores/` para cotejo visual, y pasar a [grunch/caracas](https://github.com/grunch/caracas) únicamente las etapas comprendidas entre `1772` y `1936`.
 4. **Validar visualmente antes de integrar:** capturas Playwright por época + revisión de planta sin cubiertas + exportación GLB de respaldo.
 5. **Integrar en [grunch/caracas](https://github.com/grunch/caracas) mediante el adaptador al `lienzo.js`** (`src/hitos/<id>-modelo.js` + `src/hitos/<id>.js` + registro en `partes.js` + actualización de `datos/*.js`, `marcas-datos.js`, `fichas-datos.js` y `specs/08-*.md`), siempre en una rama y PR dedicados.
+
+## Actualización de los arcos laterales
+
+Trasladar los bloques 3–4 de `src/capitolio.js` al modelo adaptado de Caracas, conservando su adaptación al lienzo, el mapeo a las esquinas y los grupos de cúpula y palmas. La corrección abre el paso oeste y utiliza la misma portada de medio punto con frontón triangular para ambos lados, desde 1889. No copiar el archivo entero sobre el modelo adaptado: contiene optimizaciones y ajustes propios de Caracas. Evidencia y límites: [investigación del Palacio](palacio-federal-legislativo.md#corrección-de-los-accesos-laterales-diciembre-de-2026).

@@ -72,3 +72,30 @@ test('el modo ciudad reduce sustancialmente el conteo de triángulos para integr
     assert.ok(ciudad < estudio, `ciudad (${ciudad}) debe tener menos triángulos que estudio (${estudio}) en ${anio}`);
   }
 });
+
+test('ambos laterales tienen arcos equivalentes y pasos libres desde 1889', async () => {
+  const { Raycaster, Vector3 } = await import('three');
+  for (const anio of [1889, 1911, 1936, 1958]) {
+    for (const optimizar of [false, true]) {
+      const { edificio } = crearCapitolio({ anio, optimizar });
+      edificio.updateMatrixWorld(true);
+      if (!optimizar) {
+        const este = edificio.getObjectByName('Arco Ceremonial Oriental');
+        const oeste = edificio.getObjectByName('Arco Ceremonial Occidental');
+        assert.ok(este && oeste, `faltan portadas en ${anio}`);
+        const a = new Box3().setFromObject(este);
+        const b = new Box3().setFromObject(oeste);
+        for (const eje of ['y', 'z']) {
+          assert.ok(Math.abs(a.min[eje] - b.min[eje]) < 1e-5);
+          assert.ok(Math.abs(a.max[eje] - b.max[eje]) < 1e-5);
+        }
+      }
+      for (const lado of [-1, 1]) {
+        for (const z of [-2.5, -0.25, 2]) {
+          const rayo = new Raycaster(new Vector3(lado * 48, 3, z), new Vector3(-lado, 0, 0), 0, 25);
+          assert.equal(rayo.intersectObject(edificio, true).length, 0, `paso obstruido ${anio}, lado ${lado}, z ${z}, optimizar ${optimizar}`);
+        }
+      }
+    }
+  }
+});
