@@ -1303,8 +1303,9 @@ export function crearCapitolio({ anio = 1772, optimizar = true, nivelDetalle = '
       const frente = grupo(cara * (profundidad / 2 + 0.06), 0, cara * Math.PI / 2, '', g);
       for (const lado of [-1, 1]) {
         caja(lado * 5.35, 0.3, 0, 2.5, 0.6, 0.5, 'zocalo', frente);
-        for (let y = 0.85; y < 5.0; y += 0.58) {
-          caja(lado * 5.35, y, 0, 2.42, 0.52, 0.24, 'cal', frente);
+        const pasoJunta = ciudad ? 1.16 : 0.58;
+        for (let y = 0.59 + pasoJunta / 2; y < 5.0; y += pasoJunta) {
+          caja(lado * 5.35, y, 0, 2.42, pasoJunta - 0.06, 0.24, 'cal', frente);
         }
         caja(lado * 5.35, 5.2, 0, 2.65, 0.32, 0.48, 'cal', frente);
         caja(lado * 5.35, 10.35, 0, 2.65, 0.3, 0.48, 'cal', frente);
