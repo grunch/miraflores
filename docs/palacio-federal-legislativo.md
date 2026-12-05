@@ -59,7 +59,7 @@ Este es uno de los hallazgos más importantes para evitar anacronismos entre ép
 | **1889** | `MAPA` (índice 3) | **Capitolio y Palacio Federal (Luciano Urdaneta)** | Conjunto neoclásico completo: Palacio Federal norte con pórtico curvo, cariátides (1876) y escalinata al patio; Palacio Legislativo sur (1873); ala este dividida por arco ceremonial con jardín frontal; ala oeste también dividida por un arco ceremonial; fuente británica (1875) y chaguaramos jóvenes. **Bóveda elíptica achatada original de 1877**, antes de la sobrecúpula belga. |
 | **1911** | `MAPA` (índice 4) | **Capitolio Federal · Sobrecúpula de 1890** | Incorpora la **sobrecúpula metálica belga de hierro y zinc con linterna calada** de Antonio Malaussena (1890–1891), chaguaramos más altos y bandera de 7 estrellas en circunferencia. |
 | **1936** | `MAPA` (índice 5) | **Palacio Federal Legislativo (década de 1930)** | Cotejado directamente con `congreso-1930.jpg`: muros ocre-crema, columnas corintias blancas con capiteles de bronce, frontones triangulares en pabellones de esquina, sobrecúpula de zinc con linterna calada, chaguaramos maduros y bandera con arco de 7 estrellas (ley de 1930). |
-| **1958+** | `HITO` (referencia moderna) | **Palacio Federal Legislativo · Cúpula Dorada** | Cotejado contra las 4 fotos modernas de `recursos/congreso/`: sobrecúpula elíptica dorada de aluminio anodizado con tambor de celosía y cupulín dorado, acabado exterior blanco marfil y techos metálicos rojos en alas laterales y norte. No entra en el mapa de [grunch/caracas](https://github.com/grunch/caracas) (que termina en 1936), sirve como referencia visual contemporánea. |
+| **1958+** | `HITO` (referencia moderna) | **Palacio Federal Legislativo · Cúpula Dorada** | Cotejado contra las 4 fotos modernas de `recursos/congreso/`: sobrecúpula elíptica dorada de aluminio anodizado con tambor de celosía y cupulín dorado, acabado exterior blanco marfil y techos metálicos rojos en alas laterales y norte. No entra en el mapa de [grunch/caracas](https://github.com/grunch/caracas) (que llega hasta 1946), sirve como referencia visual contemporánea. |
 
 ---
 
@@ -68,7 +68,7 @@ Este es uno de los hallazgos más importantes para evitar anacronismos entre ép
 Las cinco imágenes aportadas sirvieron únicamente como guía volumétrica e histórica (no se publican ni se usan como texturas; licencias de terceros sin verificar):
 
 1. **`congreso-1930.jpg`** (fotografía histórica coloreada, ca. 1930): guía directa para `1911` y `1936`. Muestra el pabellón de esquina con **frontón triangular**, portada arqueada lateral con gradas, pilastras y columnas corintias blancas con capiteles oscuros, muros crema-ocre y, al fondo sobre la azotea, la **linterna calada con rosetones circulares** de la sobrecúpula belga de Malaussena.
-2. **`14407977-4632652c.jpg`** (vista aérea completa desde el NE): define la composición exacta de toda la manzana: Salón Elíptico con cúpula elíptica dorada elongada E–O al norte; pabellones de esquina con frontones; ala este de dos niveles remetida con jardín de calle, pequeña fuente octogonal, techos rojos y **arco ceremonial central** con parapeto curvo; ala oeste también dividida por un arco ceremonial de dos niveles; ala sur frente al Palacio de las Academias; patio central con plaza circular, fuente y densos chaguaramos.
+2. **`14407977-4632652c.jpg`** (vista aérea completa desde el NE): define la composición exacta de toda la manzana: Salón Elíptico con cúpula elíptica dorada elongada E–O al norte; pabellones de esquina con frontones; ala este de dos niveles remetida con jardín de calle, pequeña fuente octogonal, techos rojos y **arco ceremonial central** con frontón triangular; ala oeste de dos niveles dividida por un arco ceremonial; ala sur frente al Palacio de las Academias; patio central con plaza circular, fuente y densos chaguaramos.
 3. **`congreso2.jpeg`** (vista aérea oblicua NE): confirma los techos metálicos rojos dentro de pretiles blancos en el ala norte y ala este, la proporción de la cúpula dorada respecto al tambor de celosía y la relación con la aguja neogótica del Palacio de las Academias al sur.
 4. **`73f1ad4b36a3943db71050dc335ea510.jpg`** (vista desde el patio hacia el Salón Elíptico): guía directa del **pórtico curvo sur** sobre terraza elevada con 6 columnas corintias, **medallón circular del Escudo Nacional** flanqueado por puertas arqueadas de madera y la **gran escalinata monumental** con barandas bajando al patio.
 5. **`istockphoto-1294499711-170667a.jpg`** (fachada norte a nivel peatonal): precisa el ritmo de **5 columnas corintias** por ala flanqueante, ventanas arqueadas con rejas, verja perimetral de hierro, cariátides flanqueando el ingreso curvo, balaustrada superior con remate del escudo y capiteles de bronce oscuro.
@@ -82,7 +82,7 @@ Las cinco imágenes aportadas sirvieron únicamente como guía volumétrica e hi
 - **Código y pruebas:**
   - `src/capitolio-datos.js` — cronología, fuentes y fichas.
   - `src/capitolio.js` — `crearCapitolio({ anio, optimizar: true, nivelDetalle: 'estudio' | 'ciudad' })`.
-  - `capitolio.html` y `src/capitolio-visor.js` — visor interactivo con 6 cámaras, cubiertas desmontables y exportación GLB.
+  - `capitolio.html` y `src/capitolio-visor.js` — visor interactivo con 8 cámaras, cubiertas desmontables y exportación GLB.
   - `tests/capitolio.test.js` — pruebas unitarias (cronología, límites, vértices finitos, cubiertas y reducción de triángulos en modo `ciudad`).
   - `scripts/validar-capitolio.mjs` — validación Playwright con capturas y exportación de los 6 GLB en `entregables/capitolio/`.
 - **Integración en [grunch/caracas](https://github.com/grunch/caracas):** fusionada en [grunch/caracas#143](https://github.com/grunch/caracas/pull/143); el procedimiento seguido está en [docs/integracion-caracas-capitolio.md](integracion-caracas-capitolio.md).
@@ -91,6 +91,30 @@ Las cinco imágenes aportadas sirvieron únicamente como guía volumétrica e hi
 
 El estudio anterior interpretaba erróneamente el ala oeste como un cuerpo continuo y el arco este con remate curvo. La vista aérea existente `14407977-4632652c.jpg` muestra ambas portadas; se volvió a cotejar con la [fotografía del arco oeste de JuanJavierTG, tomada el 16 de agosto de 2013](https://commons.wikimedia.org/wiki/File:Arco_oeste_del_Palacio_Federal_Legislativo.jpg). Se reconocen el vano de medio punto, el frontón triangular con molduras y las jambas almohadilladas. [IAM Venezuela (2017)](https://iamvenezuela.org/2017/06/palacio-federal-legislativo/) fecha en **1881** la colocación de los arcos a ambos lados del conjunto. Por eso la corrección aplica a 1889, 1911, 1936 y la referencia moderna, sin alterar el convento.
 
-Ambas portadas comparten ahora la misma elevación; el paso oeste atraviesa realmente el ala, sin muro, galería ni cubierta plana que lo obstruyan. Se mantienen las distintas profundidades de las alas, las cubiertas planas occidentales y las cubiertas rojas orientales que muestra la vista aérea: la correspondencia de los arcos no demuestra simetría absoluta de toda la manzana. Las dimensiones y molduras siguen siendo aproximaciones visuales, no un levantamiento métrico. Las fotos se consultan como referencia y no se redistribuyen.
+Ambas portadas comparten ahora la misma elevación; el paso oeste atraviesa realmente el ala, sin muro, galería ni cubierta plana que lo obstruyan. En esa primera corrección se mantuvieron las distintas profundidades de las alas, las cubiertas planas occidentales y las cubiertas rojas orientales que muestra la vista aérea: la correspondencia de los arcos no demuestra simetría absoluta de toda la manzana. Las dimensiones y molduras siguen siendo aproximaciones visuales, no un levantamiento métrico. Las fotos se consultan como referencia y no se redistribuyen.
 
 Validación reproducible: `node scripts/validar-capitolio-laterales.mjs` con servidor en el puerto 5185; capturas propias en `docs/capturas/capitolio-laterales/`. Las pruebas comprueban los pasos libres y las elevaciones equivalentes.
+
+
+## Cotejo con las nuevas tomas congreso01–04 (diciembre de 2026)
+
+Se revisaron visualmente las cuatro imágenes locales, sin redistribuirlas:
+
+| Referencia | Observación utilizada |
+|---|---|
+| `congreso01.jpeg` | Aérea de conjunto, marca visible Ramón Lepage: palacio norte dominante, alas laterales retiradas, cuerpo sur estrecho y dosel de palmeras. Fecha y licencia no verificadas. |
+| `congreso02.jpg` | Aérea NE cercana: cubiertas rojas visibles dentro de pretiles, proporción vertical de la cúpula y las palmeras, corredores interiores de dos pisos. Fecha y licencia no verificadas. |
+| `congreso03.jpeg` | Aérea general: cubiertas claras, jardín exterior en el costado visible y relación entre fuente, canteros y cúpula. Fecha y licencia no verificadas. |
+| `congreso04.png` | Captura satelital aportada por el usuario: retiro en **ambos** laterales, alas estrechas, patio longitudinal con cuatro canteros curvos y accesos transversales alineados con la fuente. No contiene una escala ni fecha de captura verificadas. |
+
+La comparación de planta se hace con el norte arriba, como la satelital. Se conserva la huella nominal 92 × 108 m; se ajustan proporciones internas, no se afirma un calce georreferenciado ni una coincidencia píxel a píxel. Las principales correcciones respecto al estudio anterior son:
+
+- Alas laterales generadas con la misma función: centro X ±33,2 m y crujía nominal de 8 m. Antes el oeste estaba casi al borde de la calle, era más ancho y carecía de jardín. Las cubiertas occidentales planas permanecen distintas de las orientales de poca pendiente.
+- Cuerpo sur reducido de 15,6 a 9,6 m de fondo y desplazado hacia el borde sur; patio alargado a 52 × 68 m y fuente centrada en el eje de los dos arcos (Z = 5 m).
+- Cuatro canteros con entrantes curvos en torno a la fuente, en lugar de rectángulos y una plaza circular sobredimensionada.
+- 36 palmeras en detalle estudio, con frondas arqueadas y foliolos; 12 en detalle ciudad. La altura moderna nominal de 21,5 m y la distribución son aproximaciones visuales, no un censo botánico. La cúpula dorada recibe mayor desarrollo vertical para acercarse a `congreso02`.
+- Las imágenes muestran **dos acabados de cubierta**, sin fechas suficientes para ordenarlos: el visor permite «Clara · vista satelital» y «Roja · foto aérea 02» en 1958+. El acabado claro es la referencia por defecto. No se atribuye uno a una reforma fechada.
+
+Los cambios de planta del conjunto neoclásico se comparten desde 1889 como hipótesis de continuidad arquitectónica. Las fotos actuales no prueban la forma exacta de los jardines ni cada detalle en 1889/1911/1936; esa retroproyección requiere documentación de época. El convento de 1772 y 1843 no cambia. El acabado moderno y el aumento de la cúpula dorada solo afectan a 1958+.
+
+Capturas propias comparables: `docs/capturas/capitolio-aereas/antes/` y `despues/`; reproducibles con `node scripts/validar-capitolio-aereas.mjs` en el puerto 5185. No se incluyen las fotografías ni la captura satelital en los entregables.

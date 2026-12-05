@@ -259,3 +259,10 @@ Para futuros edificios (como **Casa Amarilla**, **Palacio de las Academias / Con
 ## Actualización de los arcos laterales
 
 Trasladar los bloques 3–4 de `src/capitolio.js` al modelo adaptado de Caracas, conservando su adaptación al lienzo, el mapeo a las esquinas y los grupos de cúpula y palmas. La corrección abre el paso oeste y utiliza la misma portada de medio punto con frontón triangular para ambos lados, desde 1889. No copiar el archivo entero sobre el modelo adaptado: contiene optimizaciones y ajustes propios de Caracas. Evidencia y límites: [investigación del Palacio](palacio-federal-legislativo.md#corrección-de-los-accesos-laterales-diciembre-de-2026).
+
+
+## Revisión aérea con congreso01–04
+
+La revisión posterior a los arcos también cambia la planta: ambos laterales retirados y estrechos, cuerpo sur estrecho, patio longitudinal, accesos alineados con la fuente y canteros curvos. El modelo genera ambos costados con una misma función y conserva el grupo `Chaguaramos del patio`. Al portarlo a [grunch/caracas](https://github.com/grunch/caracas), mantener el adaptador bilineal, la separación por componentes y volver a medir el presupuesto de geometría: no basta con sustituir solo la portada del PR #539. El grupo de palmeras debe conservar su transformación padre al extraerlo del patio.
+
+`crearCapitolio({ anio: 1958, cubiertaModerna: 'clara' })` permite las dos referencias de acabado (la alternativa es `cubiertaModerna: 'roja'`); esta opción y la cúpula dorada son exclusivas de la referencia moderna, no de los mapas históricos. Ver [cotejo y límites](palacio-federal-legislativo.md#cotejo-con-las-nuevas-tomas-congreso0104-diciembre-de-2026). Esta revisión aérea está integrada en la rama del [PR grunch/caracas#545](https://github.com/grunch/caracas/pull/545), pendiente de revisión y fusión; las fotos modernas no acreditan por sí solas los jardines históricos.

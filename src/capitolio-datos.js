@@ -104,7 +104,7 @@ export function etapaCapitolio(anio) {
       historia:
         'En 1958 se instaló la característica sobrecúpula elíptica de aluminio anodizado dorado con tambor de celosía metálica y cupulín dorado que eleva el conjunto hasta cerca de 26 metros. Esta etapa es posterior al último mapa de grunch/caracas (1946), pero se incluye como hito de cotejo directo frente a las vistas aéreas y frontales actuales de recursos/congreso.',
       certeza:
-        'Alta en volumetría exterior, cúpula elíptica dorada, escalinata curva hacia el patio, arco de acceso oriental, techos rojos laterales y jardines, cotejados contra las cuatro fotografías modernas en recursos/congreso/. Las dimensiones exactas siguen siendo aproximadas para revisión.',
+        'Cotejo visual con las tomas aéreas congreso01–03 y la vista satelital congreso04: alas laterales retiradas, cuerpo sur estrecho, dos arcos, cuatro canteros curvos y palmeras densas. Las cubiertas claras y rojas corresponden a referencias distintas sin fecha comprobada. Dimensiones, alturas y detalles aproximados; no es un levantamiento.',
     },
   };
 

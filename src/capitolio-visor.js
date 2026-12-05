@@ -67,7 +67,8 @@ function liberarModelo(actual) {
 
 function cambiar(anio) {
   liberarModelo(modelo);
-  modelo = crearCapitolio({ anio });
+  modelo = crearCapitolio({ anio, cubiertaModerna: $('#acabado-cubierta').value });
+  $('#acabado-cubierta').disabled = anio !== 1958;
   escena.add(modelo.edificio);
   modelo.cubiertas.visible = $('#techos').checked;
   const e = modelo.etapa;
@@ -83,6 +84,8 @@ function cambiar(anio) {
   dibujar();
   window.estudioCapitolio = { ...modelo, render, escena, camara, control };
 }
+
+$('#acabado-cubierta').addEventListener('change', () => cambiar(modelo.etapa.anio));
 
 for (const anio of ANIOS_CAPITOLIO) {
   const b = document.createElement('button');
@@ -115,7 +118,7 @@ const vistas = {
   // Interior del patio mirando al norte hacia la escalinata curva y la cúpula (73f1ad4b...jpg) o claustro
   patio: { pos: [2, 16, 36], target: [0, 12, -40] },
   // Planta cenital completa de la manzana 92 × 108 m
-  planta: { pos: [0, 215, -0.01], target: [0, 0, 0] },
+  planta: { pos: [0, 235, 0.01], target: [0, 0, 0] },
   // Detalle cercano de la cúpula elíptica / pórtico curvo norte o portada de la iglesia colonial
   detalle: { pos: [42, 28, -94], target: [2, 14, -43] },
 };

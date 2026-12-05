@@ -91,11 +91,40 @@ test('ambos laterales tienen arcos equivalentes y pasos libres desde 1889', asyn
         }
       }
       for (const lado of [-1, 1]) {
-        for (const z of [-2.5, -0.25, 2]) {
+        for (const z of [2.75, 5, 7.25]) {
           const rayo = new Raycaster(new Vector3(lado * 48, 3, z), new Vector3(-lado, 0, 0), 0, 25);
           assert.equal(rayo.intersectObject(edificio, true).length, 0, `paso obstruido ${anio}, lado ${lado}, z ${z}, optimizar ${optimizar}`);
         }
       }
     }
   }
+});
+
+
+test('el cotejo aéreo conserva retiros bilaterales, crujía sur estrecha y cubiertas modernas alternativas', () => {
+  const { edificio } = crearCapitolio({anio:1958, optimizar:false});
+  const este = new Box3().setFromObject(edificio.getObjectByName('Ala Este · Bloque Norte'));
+  const oeste = new Box3().setFromObject(edificio.getObjectByName('Ala Oeste · Bloque Norte'));
+  assert.ok(Math.abs(este.max.x + oeste.min.x) < 1e-5);
+  assert.ok(este.max.x < 39 && oeste.min.x > -39, 'ambas alas dejan jardín hacia la calle');
+  const sur = edificio.getObjectByName('Ala Sur · Palacio Legislativo');
+  assert.equal(sur.children[0].scale.z, 9.6);
+  const patio = edificio.getObjectByName('Patio Central');
+  assert.equal(patio.position.x, 0);
+  assert.equal(patio.position.z, edificio.getObjectByName('Arco Ceremonial Occidental').position.z);
+  const palmas = edificio.getObjectByName('Chaguaramos del patio');
+  assert.equal(palmas.children.length, 36);
+  assert.equal(edificio.userData.cubiertaModerna, 'clara');
+  const roja = crearCapitolio({anio:1958,cubiertaModerna:'roja',optimizar:false});
+  assert.equal(roja.edificio.userData.cubiertaModerna,'roja');
+  const coloresCubiertas = (cubiertas) => {
+    const colores = new Set();
+    cubiertas.traverse((o) => { if (o.isMesh) colores.add(o.material.color.getHex()); });
+    return colores;
+  };
+  const clara = coloresCubiertas(crearCapitolio({anio:1958, optimizar:false}).cubiertas);
+  const rojas = coloresCubiertas(roja.cubiertas);
+  assert.ok(clara.has(0xd5d3cb) && !clara.has(0xb54e3c), 'acabado claro en las cubiertas');
+  assert.ok(rojas.has(0xb54e3c) && !rojas.has(0xd5d3cb), 'acabado rojo en las cubiertas');
+  assert.throws(()=>crearCapitolio({cubiertaModerna:'azul'}),RangeError);
 });
