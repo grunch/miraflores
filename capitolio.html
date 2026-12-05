@@ -4,6 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Palacio Federal Legislativo · Estudio por épocas</title>
+  <style>
+    .herramientas label { display:flex; align-items:center; flex-wrap:wrap; gap:6px; max-width:100%; }
+    .herramientas select { min-width:0; max-width:100%; }
+    .ficha { overflow-wrap:anywhere; }
+  </style>
 </head>
 <body>
   <aside class="ficha">
@@ -23,11 +28,11 @@
       <summary>Fuentes y criterio de reconstrucción</summary>
       <ul id="fuentes"></ul>
       <p><strong>Aclaratoria histórica:</strong> en 1772 y 1843 esta manzana (Las Monjas · Padre Sierra · La Bolsa · San Francisco) la ocupaba el <strong>Convento de las Concepciones</strong>, no el de San Francisco (ubicado al sur, donde luego estuvo la Universidad Central / Palacio de las Academias y donde sesionó provisionalmente el Congreso).</p>
-      <p>Se cotejaron las cinco referencias de <code>recursos/congreso/</code>: la vista histórica <code>congreso-1930.jpg</code> (linterna calada de la sobrecúpula belga de Antonio Malaussena y frontón lateral) y cuatro vistas modernas de la sobrecúpula dorada de 1958, escalinata curva al patio, arco oriental y fachada norte. Las imágenes no se redistribuyen ni se usan como texturas.</p>
-      <p>La huella nominal de 92 × 108 m coincide con el hito de <code>../caracas/src/hitos/datos/civiles.js</code>. Los alzados coloniales, alturas y ornamentos son interpretaciones procedurales para revisión antes de integrar.</p>
+      <p>Se cotejaron las referencias de <code>recursos/congreso/</code>: la vista histórica <code>congreso-1930.jpg</code> (linterna calada de la sobrecúpula belga de Antonio Malaussena y frontón lateral) y cuatro vistas modernas de la sobrecúpula dorada de 1958, escalinata curva al patio, ambos arcos y fachada norte. Las nuevas tomas congreso01–04 permiten revisar los retiros laterales, el ala sur estrecha, los canteros curvos y la densidad de palmeras. Las imágenes no se redistribuyen ni se usan como texturas.</p>
+      <p>La huella nominal de 92 × 108 m coincide con el hito de <a href="https://github.com/grunch/caracas">grunch/caracas</a>. Los alzados coloniales, alturas y ornamentos son interpretaciones procedurales para revisión antes de integrar.</p>
     </details>
     <button id="exportar">↓ Descargar modelo GLB</button>
-    <p class="nota">Propuesta para revisar antes de integrar en ../caracas. Guía técnica en <code>docs/integracion-caracas-capitolio.md</code>.</p>
+    <p class="nota">Propuesta para revisar antes de integrar en grunch/caracas. Guía técnica en <code>docs/integracion-caracas-capitolio.md</code>.</p>
   </aside>
   <main>
     <div id="visor" aria-label="Modelo tridimensional del Palacio Federal Legislativo y Convento de las Concepciones"></div>
@@ -40,6 +45,7 @@
       <button data-vista="patio">Patio / Claustro</button>
       <button data-vista="planta">Planta</button>
       <button data-vista="detalle">Detalle Cúpula / Portada</button>
+      <label>Cubierta moderna <select id="acabado-cubierta" aria-label="Acabado de las cubiertas modernas"><option value="clara">Clara · vista satelital</option><option value="roja">Roja · foto aérea 02</option></select></label>
       <label><input id="techos" type="checkbox" checked> Cubiertas</label>
     </div>
     <div class="orientacion">-Z NORTE (PALACIO FEDERAL / IGLESIA) · +Z SUR (PALACIO LEGISLATIVO / HUERTA) · +X ESTE (LAS MONJAS)<br><span>Arrastra para girar · rueda para acercar</span></div>
