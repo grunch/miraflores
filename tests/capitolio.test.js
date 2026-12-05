@@ -117,5 +117,14 @@ test('el cotejo aéreo conserva retiros bilaterales, crujía sur estrecha y cubi
   assert.equal(edificio.userData.cubiertaModerna, 'clara');
   const roja = crearCapitolio({anio:1958,cubiertaModerna:'roja',optimizar:false});
   assert.equal(roja.edificio.userData.cubiertaModerna,'roja');
+  const coloresCubiertas = (cubiertas) => {
+    const colores = new Set();
+    cubiertas.traverse((o) => { if (o.isMesh) colores.add(o.material.color.getHex()); });
+    return colores;
+  };
+  const clara = coloresCubiertas(crearCapitolio({anio:1958, optimizar:false}).cubiertas);
+  const rojas = coloresCubiertas(roja.cubiertas);
+  assert.ok(clara.has(0xd5d3cb) && !clara.has(0xb54e3c), 'acabado claro en las cubiertas');
+  assert.ok(rojas.has(0xb54e3c) && !rojas.has(0xd5d3cb), 'acabado rojo en las cubiertas');
   assert.throws(()=>crearCapitolio({cubiertaModerna:'azul'}),RangeError);
 });
