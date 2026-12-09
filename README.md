@@ -23,10 +23,11 @@ Si trabajan varios agentes (Claude, Codex, Gemini…) en paralelo, deben seguir 
 
 ## Visores
 
-`vite.config.js` compila doce páginas. La portada (`index.html`) es el catálogo completo: 27 accesos directos, búsqueda por nombre y enlaces a una época modelada de cada conjunto. Congreso Nacional también aparece como Capitolio; La Rotunda abre en 1911. Miraflores y Panteón tienen su visor en `palacio-miraflores.html`.
+`vite.config.js` compila trece páginas. La portada (`index.html`) es el catálogo completo: 28 accesos directos, búsqueda por nombre y enlaces a una época modelada de cada conjunto. Congreso Nacional también aparece como Capitolio; La Rotunda abre en 1911. Miraflores y Panteón tienen su visor en `palacio-miraflores.html`.
 
 | Página | Estudio | Épocas | Validación (puerto por defecto) |
 |---|---|---|---|
+| `/plaza-venezolano.html` | Plaza de San Jacinto / El Venezolano | 1772, 1843, 1889, 1911, 1936, 1946 | `scripts/validar-plaza-venezolano.mjs` (5187) |
 | `/plaza-bolivar.html` | Plaza Mayor / Plaza Bolívar | 1772, 1843, 1889, 1911, 1936 | `scripts/validar-plaza-bolivar.mjs` (5183) |
 | `/` (`index.html`) | Catálogo completo y buscador | — | `scripts/validar-catalogo.mjs` (5184) |
 | `/palacio-miraflores.html` | Palacio de Miraflores (ca. 1911) y Santísima Trinidad / Panteón Nacional | 1772, 1843, 1889, 1911, 1936 | `npm run validar:visor` (5174) |
@@ -45,6 +46,12 @@ Por ejemplo, para validar San Francisco: `npm run dev -- --port 5176` y, en otra
 Los visores ofrecen, en general, perspectiva, fachada, planta y vistas cercanas o de patio; ocultación de cubiertas; detalle `estudio`/`ciudad`, y exportación GLB. Los GLB y las capturas son material de revisión, en `entregables/` (o `docs/capturas/` en El Silencio). Caracas genera la geometría en tiempo de ejecución y no carga esos GLB.
 
 ## Estudios
+
+### Plaza de San Jacinto / El Venezolano
+
+`src/plaza-venezolano.js` ofrece seis épocas, capas, comparación de los dos estados de 1889 y exportación GLB. Reloj, pila India, monumento civil y mercado al aire libre con jaulas abiertas.
+- [Investigación y fuentes](docs/plaza-venezolano-investigacion.md) · [Integración en Caracas](docs/integracion-caracas-plaza-venezolano.md)
+- Renders y seis GLB propios: `entregables/plaza-venezolano/`. La integración mejora el hito ya existente, sus pavimentos y jaulas.
 
 ### Plaza Mayor / Plaza Bolívar
 
