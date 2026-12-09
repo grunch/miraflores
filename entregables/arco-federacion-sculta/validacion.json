@@ -1,0 +1,11 @@
+{
+  "version": "0.4.6 WASM",
+  "piezas": 231,
+  "triangulos_glb": 15280,
+  "bytes_glb": 664496,
+  "evaluacion_motor_ms": 133.84,
+  "cli_exportacion_y_cuatro_vistas_segundos": 1.553,
+  "strict": "WT=ok NM=0 B=0 en todas las piezas",
+  "unidades": "m",
+  "eje_glb": "Y arriba"
+}

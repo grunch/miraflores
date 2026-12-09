@@ -23,10 +23,11 @@ Si trabajan varios agentes (Claude, Codex, Gemini…) en paralelo, deben seguir 
 
 ## Visores
 
-`vite.config.js` compila trece páginas. La portada (`index.html`) es el catálogo completo: 28 accesos directos, búsqueda por nombre y enlaces a una época modelada de cada conjunto. Congreso Nacional también aparece como Capitolio; La Rotunda abre en 1911. Miraflores y Panteón tienen su visor en `palacio-miraflores.html`.
+`vite.config.js` compila catorce páginas. La portada (`index.html`) es el catálogo completo: 29 accesos directos, búsqueda por nombre y enlaces a una época modelada de cada conjunto. Congreso Nacional también aparece como Capitolio; La Rotunda abre en 1911. Miraflores y Panteón tienen su visor en `palacio-miraflores.html`.
 
 | Página | Estudio | Épocas | Validación (puerto por defecto) |
 |---|---|---|---|
+| `/arco-federacion.html` | Arco de la Federación | 1911, 1936, 1946 | `scripts/validar-arco-federacion.mjs` (5188) |
 | `/plaza-venezolano.html` | Plaza de San Jacinto / El Venezolano | 1772, 1843, 1889, 1911, 1936, 1946 | `scripts/validar-plaza-venezolano.mjs` (5187) |
 | `/plaza-bolivar.html` | Plaza Mayor / Plaza Bolívar | 1772, 1843, 1889, 1911, 1936 | `scripts/validar-plaza-bolivar.mjs` (5183) |
 | `/` (`index.html`) | Catálogo completo y buscador | — | `scripts/validar-catalogo.mjs` (5184) |
@@ -46,6 +47,10 @@ Por ejemplo, para validar San Francisco: `npm run dev -- --port 5176` y, en otra
 Los visores ofrecen, en general, perspectiva, fachada, planta y vistas cercanas o de patio; ocultación de cubiertas; detalle `estudio`/`ciudad`, y exportación GLB. Los GLB y las capturas son material de revisión, en `entregables/` (o `docs/capturas/` en El Silencio). Caracas genera la geometría en tiempo de ejecución y no carga esos GLB.
 
 ## Estudios
+
+### Arco de la Federación
+
+Visor interactivo de la receta Sculta, con capas, vistas y exportación GLB. [Estudio, fuentes y regeneración](estudios/arco-federacion-sculta/README.md). Esculturas y heráldica esquemáticas; las tres épocas comparten una hipótesis visual.
 
 ### Plaza de San Jacinto / El Venezolano
 
