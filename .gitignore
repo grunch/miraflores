@@ -9,6 +9,8 @@ recursos/
 
 # Entregables pesados que se regeneran con los scripts de validación.
 entregables/**/*.glb
+# Entrega publicada de las seis épocas de Plaza El Venezolano.
+!entregables/plaza-venezolano/plaza-venezolano-*.glb
 entregables/**/*.zip
 entregables/**/*.jpg
 
