@@ -2,6 +2,8 @@
 
 Destino: [grunch/caracas](https://github.com/grunch/caracas). La plaza ya existe en las seis épocas en la base `e2ca9ae62` (PRs #649, #651, #656). No se debe añadir otro hito ni superponer el GLB del estudio sobre ella.
 
+Implementación y evidencia comparativa: [PR #661 de grunch/caracas](https://github.com/grunch/caracas/pull/661), en borrador hasta revisión humana. [Documentación de implementación](https://github.com/grunch/caracas/blob/feat/estudio-plaza-venezolano/docs/plaza-venezolano-estudio.md).
+
 ## Contrato del estudio
 
 `crearPlazaVenezolano({anio, nivelDetalle, estatua1889})` devuelve `{plaza, capas, etapa, implantacion}`. Años: 1772, 1843, 1889, 1911, 1936, 1946. Detalles: `estudio` y `ciudad`. Año o detalle inválido lanza `RangeError`. `estatua1889` permite comparar las dos situaciones de ese año; por defecto se conserva la huella que usa Caracas.
