@@ -9,6 +9,7 @@ recursos/
 
 # Entregables pesados que se regeneran con los scripts de validación.
 entregables/**/*.glb
+!entregables/arco-federacion-sculta/arco.glb
 entregables/**/*.zip
 entregables/**/*.jpg
 

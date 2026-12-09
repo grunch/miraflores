@@ -1,0 +1,15 @@
+{
+  "inicio_utc": "2026-12-09T19:46:53Z",
+  "fin_medicion_utc": "2026-12-09T19:49:46.241163+00:00",
+  "duracion_segundos": 173.2,
+  "tokens": {
+    "input_tokens": 1114261,
+    "cached_input_tokens": 1077504,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 6140,
+    "reasoning_output_tokens": 270,
+    "total_tokens": 1120401
+  },
+  "entrada_sin_cache": 36757,
+  "alcance": "Diferencia del contador real de sesi\u00f3n desde antes del ensayo hasta el \u00faltimo evento disponible; excluye cierre y respuesta final. Entrada incluye contexto repetido; output_tokens ya incluye razonamiento seg\u00fan last_usage_includes_reasoning."
+}

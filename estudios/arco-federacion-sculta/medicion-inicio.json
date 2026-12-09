@@ -1,0 +1,11 @@
+{
+  "inicio_utc": "2026-12-09T19:46:53Z",
+  "contador_previo": {
+    "input_tokens": 2123379,
+    "cached_input_tokens": 2048000,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 5932,
+    "reasoning_output_tokens": 400,
+    "total_tokens": 2129311
+  }
+}

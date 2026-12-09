@@ -1,0 +1,464 @@
+OK [133.84ms] parts=231
+- arquitrabe: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=17.017 bbox=[-8.15,-2.17,14.18]..[8.15,2.17,14.42] size=[16.30,4.35,0.24]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- asta_der_dorso_0: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[5.04,2.35,11.79]..[6.18,2.44,14.21] size=[1.14,0.09,2.41]
+  tags: bottom(1) side(8) top(1)
+- asta_der_dorso_1: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[5.52,2.35,11.72]..[6.14,2.44,14.28] size=[0.63,0.09,2.56]
+  tags: bottom(1) side(8) top(1)
+- asta_der_dorso_2: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[6.00,2.35,11.70]..[6.09,2.44,14.30] size=[0.09,0.09,2.60]
+  tags: bottom(1) side(8) top(1)
+- asta_der_dorso_3: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[5.96,2.35,11.72]..[6.58,2.44,14.28] size=[0.63,0.09,2.56]
+  tags: bottom(1) side(8) top(1)
+- asta_der_dorso_4: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[5.92,2.35,11.79]..[7.06,2.44,14.21] size=[1.14,0.09,2.41]
+  tags: bottom(1) side(8) top(1)
+- asta_der_frente_0: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[5.04,-2.44,11.79]..[6.18,-2.35,14.21] size=[1.14,0.09,2.41]
+  tags: bottom(1) side(8) top(1)
+- asta_der_frente_1: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[5.52,-2.44,11.72]..[6.14,-2.35,14.28] size=[0.63,0.09,2.56]
+  tags: bottom(1) side(8) top(1)
+- asta_der_frente_2: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[6.00,-2.44,11.70]..[6.09,-2.35,14.30] size=[0.09,0.09,2.60]
+  tags: bottom(1) side(8) top(1)
+- asta_der_frente_3: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[5.96,-2.44,11.72]..[6.58,-2.35,14.28] size=[0.63,0.09,2.56]
+  tags: bottom(1) side(8) top(1)
+- asta_der_frente_4: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[5.92,-2.44,11.79]..[7.06,-2.35,14.21] size=[1.14,0.09,2.41]
+  tags: bottom(1) side(8) top(1)
+- asta_izq_dorso_0: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[-7.06,2.35,11.79]..[-5.92,2.44,14.21] size=[1.14,0.09,2.41]
+  tags: bottom(1) side(8) top(1)
+- asta_izq_dorso_1: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[-6.58,2.35,11.72]..[-5.96,2.44,14.28] size=[0.63,0.09,2.56]
+  tags: bottom(1) side(8) top(1)
+- asta_izq_dorso_2: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[-6.09,2.35,11.70]..[-6.00,2.44,14.30] size=[0.09,0.09,2.60]
+  tags: bottom(1) side(8) top(1)
+- asta_izq_dorso_3: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[-6.14,2.35,11.72]..[-5.52,2.44,14.28] size=[0.63,0.09,2.56]
+  tags: bottom(1) side(8) top(1)
+- asta_izq_dorso_4: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[-6.18,2.35,11.79]..[-5.04,2.44,14.21] size=[1.14,0.09,2.41]
+  tags: bottom(1) side(8) top(1)
+- asta_izq_frente_0: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[-7.06,-2.44,11.79]..[-5.92,-2.35,14.21] size=[1.14,0.09,2.41]
+  tags: bottom(1) side(8) top(1)
+- asta_izq_frente_1: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[-6.58,-2.44,11.72]..[-5.96,-2.35,14.28] size=[0.63,0.09,2.56]
+  tags: bottom(1) side(8) top(1)
+- asta_izq_frente_2: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[-6.09,-2.44,11.70]..[-6.00,-2.35,14.30] size=[0.09,0.09,2.60]
+  tags: bottom(1) side(8) top(1)
+- asta_izq_frente_3: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[-6.14,-2.44,11.72]..[-5.52,-2.35,14.28] size=[0.63,0.09,2.56]
+  tags: bottom(1) side(8) top(1)
+- asta_izq_frente_4: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[-6.18,-2.44,11.79]..[-5.04,-2.35,14.21] size=[1.14,0.09,2.41]
+  tags: bottom(1) side(8) top(1)
+- atico: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=172.793 bbox=[-8.05,-2.02,15.78]..[8.05,2.02,18.43] size=[16.10,4.05,2.65]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- bandera: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.051 bbox=[-0.95,-0.08,21.50]..[-0.40,0.08,22.50] size=[0.55,0.16,1.00]
+  tags: bottom(1) side(4) top(1)
+- base_der: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.459 bbox=[4.00,-2.17,0.66]..[8.10,2.17,0.91] size=[4.10,4.35,0.25]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- base_izq: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.459 bbox=[-8.10,-2.17,0.66]..[-4.00,2.17,0.91] size=[4.10,4.35,0.25]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- brazo_der: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.052 bbox=[5.04,-2.87,4.97]..[5.89,-2.58,6.10] size=[0.85,0.29,1.12]
+  tags: cap_end(1) cap_start(1) tube(24)
+- brazo_izq: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.052 bbox=[-7.06,-2.87,4.97]..[-6.21,-2.58,6.10] size=[0.85,0.29,1.12]
+  tags: cap_end(1) cap_start(1) tube(24)
+- busto_reclinado_0: V=178 F=192 WT=ok NM=0 B=0 g=0 vol=0.247 bbox=[-1.71,-0.29,19.46]..[-0.99,0.29,20.64] size=[0.72,0.59,1.17]
+  tags: surface(192)
+- busto_reclinado_2: V=178 F=192 WT=ok NM=0 B=0 g=0 vol=0.247 bbox=[0.99,-0.29,19.46]..[1.71,0.29,20.64] size=[0.72,0.59,1.17]
+  tags: surface(192)
+- cabeza_der: V=178 F=192 WT=ok NM=0 B=0 g=0 vol=0.076 bbox=[5.81,-2.94,5.21]..[6.29,-2.46,5.89] size=[0.48,0.48,0.67]
+  tags: surface(192)
+- cabeza_izq: V=178 F=192 WT=ok NM=0 B=0 g=0 vol=0.076 bbox=[-6.29,-2.94,5.21]..[-5.81,-2.46,5.89] size=[0.48,0.48,0.67]
+  tags: surface(192)
+- cabeza_reclinada_0: V=178 F=192 WT=ok NM=0 B=0 g=0 vol=0.071 bbox=[-1.56,-0.26,20.54]..[-1.04,0.26,21.06] size=[0.52,0.52,0.52]
+  tags: surface(192)
+- cabeza_reclinada_2: V=178 F=192 WT=ok NM=0 B=0 g=0 vol=0.071 bbox=[1.04,-0.26,20.54]..[1.56,0.26,21.06] size=[0.52,0.52,0.52]
+  tags: surface(192)
+- cornisa_baja: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=17.084 bbox=[-8.35,-2.33,15.29]..[8.35,2.33,15.51] size=[16.70,4.65,0.22]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- cornisa_vuelo: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=23.800 bbox=[-8.50,-2.50,15.51]..[8.50,2.50,15.79] size=[17.00,5.00,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- corona: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=23.086 bbox=[-8.50,-2.42,18.61]..[8.50,2.42,18.89] size=[17.00,4.85,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[-7.82,-2.45,15.06]..[-7.58,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[-7.27,-2.45,15.06]..[-7.03,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_10: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[-2.32,-2.45,15.06]..[-2.08,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_11: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[-1.77,-2.45,15.06]..[-1.53,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_12: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[-1.22,-2.45,15.06]..[-0.98,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_13: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[-0.67,-2.45,15.06]..[-0.43,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_14: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[-0.12,-2.45,15.06]..[0.12,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_15: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[0.43,-2.45,15.06]..[0.67,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_16: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[0.98,-2.45,15.06]..[1.22,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_17: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[1.53,-2.45,15.06]..[1.77,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_18: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[2.08,-2.45,15.06]..[2.32,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_19: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[2.63,-2.45,15.06]..[2.87,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[-6.72,-2.45,15.06]..[-6.48,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_20: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[3.18,-2.45,15.06]..[3.42,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_21: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[3.73,-2.45,15.06]..[3.97,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_22: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[4.28,-2.45,15.06]..[4.52,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_23: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[4.83,-2.45,15.06]..[5.07,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_24: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[5.38,-2.45,15.06]..[5.62,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_25: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[5.93,-2.45,15.06]..[6.17,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_26: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[6.48,-2.45,15.06]..[6.72,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_27: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[7.03,-2.45,15.06]..[7.27,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_28: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[7.58,-2.45,15.06]..[7.82,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[-6.17,-2.45,15.06]..[-5.93,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_4: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[-5.62,-2.45,15.06]..[-5.38,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_5: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[-5.07,-2.45,15.06]..[-4.83,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_6: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[-4.52,-2.45,15.06]..[-4.28,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_7: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[-3.97,-2.45,15.06]..[-3.73,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_8: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[-3.42,-2.45,15.06]..[-3.18,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- denticulo_9: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.020 bbox=[-2.87,-2.45,15.06]..[-2.63,-2.15,15.34] size=[0.24,0.30,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- dovela_0_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[4.08,-2.34,8.53]..[4.95,-2.14,9.20] size=[0.87,0.20,0.67]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[3.95,-2.34,9.14]..[4.89,-2.14,9.93] size=[0.94,0.20,0.78]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_10: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-0.34,-2.34,12.61]..[0.34,-2.14,13.44] size=[0.67,0.20,0.83]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_11: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-1.07,-2.34,12.52]..[-0.34,-2.14,13.43] size=[0.73,0.20,0.91]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_12: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-1.78,-2.34,12.35]..[-0.94,-2.14,13.32] size=[0.83,0.20,0.97]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_13: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-2.44,-2.34,12.08]..[-1.53,-2.14,13.10] size=[0.91,0.20,1.01]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_14: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-3.06,-2.34,11.74]..[-2.08,-2.14,12.77] size=[0.97,0.20,1.03]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_15: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-3.60,-2.34,11.32]..[-2.59,-2.14,12.35] size=[1.01,0.20,1.02]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_16: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-4.07,-2.34,10.84]..[-3.04,-2.14,11.84] size=[1.03,0.20,1.00]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_17: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-4.44,-2.34,10.31]..[-3.42,-2.14,11.26] size=[1.02,0.20,0.95]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_18: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-4.72,-2.34,9.74]..[-3.72,-2.14,10.62] size=[1.00,0.20,0.87]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_19: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-4.89,-2.34,9.14]..[-3.95,-2.14,9.93] size=[0.94,0.20,0.78]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[3.72,-2.34,9.74]..[4.72,-2.14,10.62] size=[1.00,0.20,0.87]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_20: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-4.95,-2.34,8.53]..[-4.08,-2.14,9.20] size=[0.87,0.20,0.67]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[3.42,-2.34,10.31]..[4.44,-2.14,11.26] size=[1.02,0.20,0.95]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_4: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[3.04,-2.34,10.84]..[4.07,-2.14,11.84] size=[1.03,0.20,1.00]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_5: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[2.59,-2.34,11.32]..[3.60,-2.14,12.35] size=[1.01,0.20,1.02]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_6: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[2.08,-2.34,11.74]..[3.06,-2.14,12.77] size=[0.97,0.20,1.03]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_7: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[1.53,-2.34,12.08]..[2.44,-2.14,13.10] size=[0.91,0.20,1.01]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_8: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[0.94,-2.34,12.35]..[1.78,-2.14,13.32] size=[0.83,0.20,0.97]
+  tags: bottom(1) side(4) top(1)
+- dovela_0_9: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[0.34,-2.34,12.52]..[1.07,-2.14,13.43] size=[0.73,0.20,0.91]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[4.08,1.94,8.53]..[4.95,2.14,9.20] size=[0.87,0.20,0.67]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[3.95,1.94,9.14]..[4.89,2.14,9.93] size=[0.94,0.20,0.78]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_10: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-0.34,1.94,12.61]..[0.34,2.14,13.44] size=[0.67,0.20,0.83]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_11: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-1.07,1.94,12.52]..[-0.34,2.14,13.43] size=[0.73,0.20,0.91]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_12: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-1.78,1.94,12.35]..[-0.94,2.14,13.32] size=[0.83,0.20,0.97]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_13: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-2.44,1.94,12.08]..[-1.53,2.14,13.10] size=[0.91,0.20,1.01]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_14: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-3.06,1.94,11.74]..[-2.08,2.14,12.77] size=[0.97,0.20,1.03]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_15: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-3.60,1.94,11.32]..[-2.59,2.14,12.35] size=[1.01,0.20,1.02]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_16: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-4.07,1.94,10.84]..[-3.04,2.14,11.84] size=[1.03,0.20,1.00]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_17: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-4.44,1.94,10.31]..[-3.42,2.14,11.26] size=[1.02,0.20,0.95]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_18: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-4.72,1.94,9.74]..[-3.72,2.14,10.62] size=[1.00,0.20,0.87]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_19: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-4.89,1.94,9.14]..[-3.95,2.14,9.93] size=[0.94,0.20,0.78]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[3.72,1.94,9.74]..[4.72,2.14,10.62] size=[1.00,0.20,0.87]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_20: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[-4.95,1.94,8.53]..[-4.08,2.14,9.20] size=[0.87,0.20,0.67]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[3.42,1.94,10.31]..[4.44,2.14,11.26] size=[1.02,0.20,0.95]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_4: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[3.04,1.94,10.84]..[4.07,2.14,11.84] size=[1.03,0.20,1.00]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_5: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[2.59,1.94,11.32]..[3.60,2.14,12.35] size=[1.01,0.20,1.02]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_6: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[2.08,1.94,11.74]..[3.06,2.14,12.77] size=[0.97,0.20,1.03]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_7: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[1.53,1.94,12.08]..[2.44,2.14,13.10] size=[0.91,0.20,1.01]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_8: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[0.94,1.94,12.35]..[1.78,2.14,13.32] size=[0.83,0.20,0.97]
+  tags: bottom(1) side(4) top(1)
+- dovela_2_9: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.102 bbox=[0.34,1.94,12.52]..[1.07,2.14,13.43] size=[0.73,0.20,0.91]
+  tags: bottom(1) side(4) top(1)
+- escudo_der_dorso: V=10 F=7 WT=ok NM=0 B=0 g=0 vol=0.512 bbox=[5.25,2.32,10.10]..[6.85,2.48,12.35] size=[1.60,0.16,2.25]
+  tags: bottom(1) side(5) top(1)
+- escudo_der_frente: V=10 F=7 WT=ok NM=0 B=0 g=0 vol=0.512 bbox=[5.25,-2.64,10.10]..[6.85,-2.48,12.35] size=[1.60,0.16,2.25]
+  tags: bottom(1) side(5) top(1)
+- escudo_izq_dorso: V=10 F=7 WT=ok NM=0 B=0 g=0 vol=0.512 bbox=[-6.85,2.32,10.10]..[-5.25,2.48,12.35] size=[1.60,0.16,2.25]
+  tags: bottom(1) side(5) top(1)
+- escudo_izq_frente: V=10 F=7 WT=ok NM=0 B=0 g=0 vol=0.512 bbox=[-6.85,-2.64,10.10]..[-5.25,-2.48,12.35] size=[1.60,0.16,2.25]
+  tags: bottom(1) side(5) top(1)
+- escudo_superior: V=266 F=288 WT=ok NM=0 B=0 g=0 vol=0.501 bbox=[-0.72,-2.38,16.20]..[0.72,-2.02,18.10] size=[1.44,0.36,1.90]
+  tags: surface(288)
+- estandarte: V=24 F=14 WT=ok NM=0 B=0 g=0 vol=0.030 bbox=[-0.98,-0.06,19.35]..[-0.86,0.06,22.65] size=[0.11,0.11,3.30]
+  tags: bottom(1) side(12) top(1)
+- figura_central_cabeza: V=178 F=192 WT=ok NM=0 B=0 g=0 vol=0.095 bbox=[-0.26,-0.26,21.59]..[0.26,0.26,22.29] size=[0.52,0.52,0.70]
+  tags: surface(192)
+- figura_central_ropa: V=64 F=34 WT=ok NM=0 B=0 g=0 vol=1.179 bbox=[-0.70,-0.45,19.10]..[0.70,0.45,21.10] size=[1.40,0.91,2.00]
+  tags: bottom(1) side(32) top(1)
+- figura_central_torso: V=222 F=240 WT=ok NM=0 B=0 g=0 vol=0.336 bbox=[-0.42,-0.33,20.60]..[0.42,0.33,21.80] size=[0.85,0.65,1.20]
+  tags: surface(240)
+- figura_reclinada_0: V=178 F=192 WT=ok NM=0 B=0 g=0 vol=0.608 bbox=[-2.98,-0.39,19.19]..[-0.82,0.39,19.91] size=[2.16,0.78,0.72]
+  tags: surface(192)
+- figura_reclinada_2: V=178 F=192 WT=ok NM=0 B=0 g=0 vol=0.608 bbox=[0.82,-0.39,19.19]..[2.98,0.39,19.91] size=[2.16,0.78,0.72]
+  tags: surface(192)
+- friso: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=57.146 bbox=[-8.10,-2.08,14.42]..[8.10,2.08,15.28] size=[16.20,4.15,0.85]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- imposta_der_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=3.915 bbox=[3.88,-2.25,8.25]..[8.22,2.25,8.45] size=[4.35,4.50,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- imposta_der_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.638 bbox=[3.72,-2.42,8.46]..[8.38,2.42,8.71] size=[4.65,4.85,0.25]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- imposta_der_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=3.725 bbox=[3.82,-2.33,8.71]..[8.28,2.33,8.89] size=[4.45,4.65,0.18]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- imposta_izq_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=3.915 bbox=[-8.22,-2.25,8.25]..[-3.88,2.25,8.45] size=[4.35,4.50,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- imposta_izq_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.638 bbox=[-8.38,-2.42,8.46]..[-3.72,2.42,8.71] size=[4.65,4.85,0.25]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- imposta_izq_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=3.725 bbox=[-8.28,-2.33,8.71]..[-3.82,2.33,8.89] size=[4.45,4.65,0.18]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- inscripcion: V=784 F=588 WT=ok NM=0 B=0 g=0 vol=0.110 bbox=[-2.48,-2.28,14.26]..[2.48,-2.18,14.84] size=[4.97,0.10,0.59]
+  tags: back(98) bottom(98) front(98) left(98) right(98) text(588) top(98)
+- laurel_0_0: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=0.014 bbox=[-0.88,-2.36,16.13]..[-0.32,-2.20,16.57] size=[0.56,0.16,0.44]
+  tags: surface(120)
+- laurel_0_1: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=0.014 bbox=[-1.18,-2.36,16.25]..[-0.62,-2.20,16.68] size=[0.56,0.16,0.44]
+  tags: surface(120)
+- laurel_0_2: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=0.014 bbox=[-1.48,-2.36,16.38]..[-0.92,-2.20,16.82] size=[0.56,0.16,0.44]
+  tags: surface(120)
+- laurel_0_3: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=0.014 bbox=[-1.78,-2.36,16.55]..[-1.22,-2.20,16.98] size=[0.56,0.16,0.44]
+  tags: surface(120)
+- laurel_0_4: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=0.014 bbox=[-2.08,-2.36,16.74]..[-1.52,-2.20,17.18] size=[0.56,0.16,0.44]
+  tags: surface(120)
+- laurel_0_5: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=0.014 bbox=[-2.38,-2.36,16.96]..[-1.82,-2.20,17.39] size=[0.56,0.16,0.44]
+  tags: surface(120)
+- laurel_0_6: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=0.014 bbox=[-2.68,-2.36,17.20]..[-2.12,-2.20,17.64] size=[0.56,0.16,0.44]
+  tags: surface(120)
+- laurel_0_7: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=0.014 bbox=[-2.98,-2.36,17.47]..[-2.42,-2.20,17.90] size=[0.56,0.16,0.44]
+  tags: surface(120)
+- laurel_2_0: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=0.014 bbox=[0.32,-2.36,16.13]..[0.88,-2.20,16.57] size=[0.56,0.16,0.44]
+  tags: surface(120)
+- laurel_2_1: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=0.014 bbox=[0.62,-2.36,16.25]..[1.18,-2.20,16.68] size=[0.56,0.16,0.44]
+  tags: surface(120)
+- laurel_2_2: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=0.014 bbox=[0.92,-2.36,16.38]..[1.48,-2.20,16.82] size=[0.56,0.16,0.44]
+  tags: surface(120)
+- laurel_2_3: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=0.014 bbox=[1.22,-2.36,16.55]..[1.78,-2.20,16.98] size=[0.56,0.16,0.44]
+  tags: surface(120)
+- laurel_2_4: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=0.014 bbox=[1.52,-2.36,16.74]..[2.08,-2.20,17.18] size=[0.56,0.16,0.44]
+  tags: surface(120)
+- laurel_2_5: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=0.014 bbox=[1.82,-2.36,16.96]..[2.38,-2.20,17.39] size=[0.56,0.16,0.44]
+  tags: surface(120)
+- laurel_2_6: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=0.014 bbox=[2.12,-2.36,17.20]..[2.68,-2.20,17.64] size=[0.56,0.16,0.44]
+  tags: surface(120)
+- laurel_2_7: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=0.014 bbox=[2.42,-2.36,17.47]..[2.98,-2.20,17.90] size=[0.56,0.16,0.44]
+  tags: surface(120)
+- mamposteria: V=82 F=160 WT=ok NM=0 B=0 g=0 vol=614.149 bbox=[-8.00,-2.00,0.00]..[8.00,2.00,15.60] size=[16.00,4.00,15.60]
+  tags: back(39) bottom(4) front(39) left(4) right(4) side(64) top(6)
+- mensula_der: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.892 bbox=[4.78,-3.25,2.48]..[7.32,-1.85,2.73] size=[2.55,1.40,0.25]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mensula_izq: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.892 bbox=[-7.32,-3.25,2.48]..[-4.78,-1.85,2.73] size=[2.55,1.40,0.25]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- moldura_alta: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=13.405 bbox=[-8.28,-2.25,18.41]..[8.28,2.25,18.59] size=[16.55,4.50,0.18]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- panel_der_dorso: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.396 bbox=[4.78,2.21,9.73]..[7.32,2.37,13.38] size=[2.55,0.15,3.65]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- panel_der_frente: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.396 bbox=[4.78,-2.37,9.73]..[7.32,-2.21,13.38] size=[2.55,0.15,3.65]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- panel_izq_dorso: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.396 bbox=[-7.32,2.21,9.73]..[-4.78,2.37,13.38] size=[2.55,0.15,3.65]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- panel_izq_frente: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.396 bbox=[-7.32,-2.37,9.73]..[-4.78,-2.21,13.38] size=[2.55,0.15,3.65]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- pedestal_der: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.702 bbox=[4.92,-3.10,0.60]..[7.17,-2.00,2.50] size=[2.25,1.10,1.90]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- pedestal_izq: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.702 bbox=[-7.17,-3.10,0.60]..[-4.92,-2.00,2.50] size=[2.25,1.10,1.90]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- pilastra_der_dorso: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=3.975 bbox=[4.55,2.00,9.00]..[7.55,2.25,14.30] size=[3.00,0.25,5.30]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- pilastra_der_frente: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=3.975 bbox=[4.55,-2.25,9.00]..[7.55,-2.00,14.30] size=[3.00,0.25,5.30]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- pilastra_izq_dorso: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=3.975 bbox=[-7.55,2.00,9.00]..[-4.55,2.25,14.30] size=[3.00,0.25,5.30]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- pilastra_izq_frente: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=3.975 bbox=[-7.55,-2.25,9.00]..[-4.55,-2.00,14.30] size=[3.00,0.25,5.30]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- pliegue_0_0: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.010 bbox=[-6.54,-3.08,2.79]..[-6.25,-2.94,4.50] size=[0.30,0.14,1.71]
+  tags: cap_end(1) cap_start(1) tube(24)
+- pliegue_0_1: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.010 bbox=[-6.24,-3.08,2.80]..[-6.09,-2.94,4.50] size=[0.16,0.14,1.71]
+  tags: cap_end(1) cap_start(1) tube(24)
+- pliegue_0_2: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.010 bbox=[-6.01,-3.08,2.80]..[-5.86,-2.94,4.50] size=[0.16,0.14,1.71]
+  tags: cap_end(1) cap_start(1) tube(24)
+- pliegue_0_3: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.010 bbox=[-5.85,-3.08,2.79]..[-5.56,-2.94,4.50] size=[0.30,0.14,1.71]
+  tags: cap_end(1) cap_start(1) tube(24)
+- pliegue_2_0: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.010 bbox=[5.56,-3.08,2.79]..[5.85,-2.94,4.50] size=[0.30,0.14,1.71]
+  tags: cap_end(1) cap_start(1) tube(24)
+- pliegue_2_1: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.010 bbox=[5.86,-3.08,2.80]..[6.01,-2.94,4.50] size=[0.16,0.14,1.71]
+  tags: cap_end(1) cap_start(1) tube(24)
+- pliegue_2_2: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.010 bbox=[6.09,-3.08,2.80]..[6.24,-2.94,4.50] size=[0.16,0.14,1.71]
+  tags: cap_end(1) cap_start(1) tube(24)
+- pliegue_2_3: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.010 bbox=[6.25,-3.08,2.79]..[6.54,-2.94,4.50] size=[0.30,0.14,1.71]
+  tags: cap_end(1) cap_start(1) tube(24)
+- plinto_grupo: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.224 bbox=[-3.20,-1.10,18.88]..[3.20,1.10,19.18] size=[6.40,2.20,0.30]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- pluma_0_0: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.018 bbox=[-4.87,-2.37,13.55]..[-3.75,-2.23,14.08] size=[1.12,0.14,0.53]
+  tags: cap_end(1) cap_start(1) tube(24)
+- pluma_0_1: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.018 bbox=[-4.93,-2.37,13.53]..[-3.77,-2.23,13.92] size=[1.16,0.14,0.39]
+  tags: cap_end(1) cap_start(1) tube(24)
+- pluma_0_2: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.018 bbox=[-4.99,-2.37,13.32]..[-3.79,-2.23,13.75] size=[1.19,0.14,0.43]
+  tags: cap_end(1) cap_start(1) tube(24)
+- pluma_0_3: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.019 bbox=[-5.04,-2.37,13.12]..[-3.79,-2.23,13.67] size=[1.25,0.14,0.55]
+  tags: cap_end(1) cap_start(1) tube(24)
+- pluma_0_4: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.021 bbox=[-5.10,-2.37,12.91]..[-3.78,-2.23,13.67] size=[1.32,0.14,0.76]
+  tags: cap_end(1) cap_start(1) tube(24)
+- pluma_2_0: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.018 bbox=[3.75,-2.37,13.55]..[4.87,-2.23,14.08] size=[1.12,0.14,0.53]
+  tags: cap_end(1) cap_start(1) tube(24)
+- pluma_2_1: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.018 bbox=[3.77,-2.37,13.53]..[4.93,-2.23,13.92] size=[1.16,0.14,0.39]
+  tags: cap_end(1) cap_start(1) tube(24)
+- pluma_2_2: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.018 bbox=[3.79,-2.37,13.32]..[4.99,-2.23,13.75] size=[1.19,0.14,0.43]
+  tags: cap_end(1) cap_start(1) tube(24)
+- pluma_2_3: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.019 bbox=[3.79,-2.37,13.12]..[5.04,-2.23,13.67] size=[1.25,0.14,0.55]
+  tags: cap_end(1) cap_start(1) tube(24)
+- pluma_2_4: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=0.021 bbox=[3.78,-2.37,12.91]..[5.10,-2.23,13.67] size=[1.32,0.14,0.76]
+  tags: cap_end(1) cap_start(1) tube(24)
+- relieve_cabeza_0: V=178 F=192 WT=ok NM=0 B=0 g=0 vol=0.040 bbox=[-3.59,-2.51,13.74]..[-3.11,-2.19,14.26] size=[0.48,0.31,0.53]
+  tags: surface(192)
+- relieve_cabeza_2: V=178 F=192 WT=ok NM=0 B=0 g=0 vol=0.040 bbox=[3.11,-2.51,13.74]..[3.59,-2.19,14.26] size=[0.48,0.31,0.53]
+  tags: surface(192)
+- relieve_cuerpo_0: V=178 F=192 WT=ok NM=0 B=0 g=0 vol=0.184 bbox=[-4.16,-2.40,12.39]..[-3.14,-2.12,14.11] size=[1.02,0.28,1.72]
+  tags: surface(192)
+- relieve_cuerpo_2: V=178 F=192 WT=ok NM=0 B=0 g=0 vol=0.184 bbox=[3.14,-2.40,12.39]..[4.16,-2.12,14.11] size=[1.02,0.28,1.72]
+  tags: surface(192)
+- resalto_6_05: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.046 bbox=[4.50,-2.30,16.05]..[7.60,-2.00,18.25] size=[3.10,0.30,2.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- resalto_m6_05: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.046 bbox=[-7.60,-2.30,16.05]..[-4.50,-2.00,18.25] size=[3.10,0.30,2.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- ropaje_der: V=64 F=34 WT=ok NM=0 B=0 g=0 vol=0.938 bbox=[5.40,-3.09,2.73]..[6.70,-2.31,4.78] size=[1.30,0.78,2.05]
+  tags: bottom(1) side(32) top(1)
+- ropaje_izq: V=64 F=34 WT=ok NM=0 B=0 g=0 vol=0.938 bbox=[-6.70,-3.09,2.73]..[-5.40,-2.31,4.78] size=[1.30,0.78,2.05]
+  tags: bottom(1) side(32) top(1)
+- sillar_der_0_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[4.16,-2.06,0.94]..[6.03,2.06,1.56] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_0_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[6.07,-2.06,0.94]..[7.94,2.06,1.56] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_10_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[4.16,-2.06,7.59]..[6.03,2.06,8.21] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_10_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[6.07,-2.06,7.59]..[7.94,2.06,8.21] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_1_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[4.16,-2.06,1.60]..[6.03,2.06,2.23] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_1_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[6.07,-2.06,1.60]..[7.94,2.06,2.23] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_2_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[4.16,-2.06,2.27]..[6.03,2.06,2.89] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_2_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[6.07,-2.06,2.27]..[7.94,2.06,2.89] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_3_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[4.16,-2.06,2.94]..[6.03,2.06,3.56] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_3_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[6.07,-2.06,2.94]..[7.94,2.06,3.56] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_4_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[4.16,-2.06,3.60]..[6.03,2.06,4.22] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_4_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[6.07,-2.06,3.60]..[7.94,2.06,4.22] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_5_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[4.16,-2.06,4.27]..[6.03,2.06,4.88] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_5_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[6.07,-2.06,4.27]..[7.94,2.06,4.88] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_6_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[4.16,-2.06,4.93]..[6.03,2.06,5.55] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_6_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[6.07,-2.06,4.93]..[7.94,2.06,5.55] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_7_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[4.16,-2.06,5.60]..[6.03,2.06,6.21] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_7_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[6.07,-2.06,5.60]..[7.94,2.06,6.21] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_8_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[4.16,-2.06,6.26]..[6.03,2.06,6.88] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_8_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[6.07,-2.06,6.26]..[7.94,2.06,6.88] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_9_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[4.16,-2.06,6.93]..[6.03,2.06,7.54] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_der_9_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[6.07,-2.06,6.93]..[7.94,2.06,7.54] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_0_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-7.94,-2.06,0.94]..[-6.07,2.06,1.56] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_0_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-6.03,-2.06,0.94]..[-4.16,2.06,1.56] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_10_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-7.94,-2.06,7.59]..[-6.07,2.06,8.21] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_10_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-6.03,-2.06,7.59]..[-4.16,2.06,8.21] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_1_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-7.94,-2.06,1.60]..[-6.07,2.06,2.23] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_1_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-6.03,-2.06,1.60]..[-4.16,2.06,2.23] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_2_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-7.94,-2.06,2.27]..[-6.07,2.06,2.89] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_2_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-6.03,-2.06,2.27]..[-4.16,2.06,2.89] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_3_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-7.94,-2.06,2.94]..[-6.07,2.06,3.56] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_3_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-6.03,-2.06,2.94]..[-4.16,2.06,3.56] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_4_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-7.94,-2.06,3.60]..[-6.07,2.06,4.22] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_4_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-6.03,-2.06,3.60]..[-4.16,2.06,4.22] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_5_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-7.94,-2.06,4.27]..[-6.07,2.06,4.88] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_5_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-6.03,-2.06,4.27]..[-4.16,2.06,4.88] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_6_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-7.94,-2.06,4.93]..[-6.07,2.06,5.55] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_6_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-6.03,-2.06,4.93]..[-4.16,2.06,5.55] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_7_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-7.94,-2.06,5.60]..[-6.07,2.06,6.21] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_7_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-6.03,-2.06,5.60]..[-4.16,2.06,6.21] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_8_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-7.94,-2.06,6.26]..[-6.07,2.06,6.88] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_8_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-6.03,-2.06,6.26]..[-4.16,2.06,6.88] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_9_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-7.94,-2.06,6.93]..[-6.07,2.06,7.54] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sillar_izq_9_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.777 bbox=[-6.03,-2.06,6.93]..[-4.16,2.06,7.54] size=[1.87,4.12,0.62]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- torso_der: V=178 F=192 WT=ok NM=0 B=0 g=0 vol=0.288 bbox=[5.67,-3.01,4.23]..[6.43,-2.39,5.43] size=[0.77,0.62,1.20]
+  tags: surface(192)
+- torso_izq: V=178 F=192 WT=ok NM=0 B=0 g=0 vol=0.288 bbox=[-6.43,-3.01,4.23]..[-5.67,-2.39,5.43] size=[0.77,0.62,1.20]
+  tags: surface(192)
+- zocalo_der: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=12.285 bbox=[3.95,-2.25,0.00]..[8.15,2.25,0.65] size=[4.20,4.50,0.65]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- zocalo_izq: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=12.285 bbox=[-8.15,-2.25,0.00]..[-3.95,2.25,0.65] size=[4.20,4.50,0.65]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+diff: +arquitrabe (vol=17.017); +asta_der_dorso_0 (vol=0.015); +asta_der_dorso_1 (vol=0.015); +asta_der_dorso_2 (vol=0.015); +asta_der_dorso_3 (vol=0.015); +asta_der_dorso_4 (vol=0.015); +asta_der_frente_0 (vol=0.015); +asta_der_frente_1 (vol=0.015); +asta_der_frente_2 (vol=0.015); +asta_der_frente_3 (vol=0.015); +asta_der_frente_4 (vol=0.015); +asta_izq_dorso_0 (vol=0.015); +asta_izq_dorso_1 (vol=0.015); +asta_izq_dorso_2 (vol=0.015); +asta_izq_dorso_3 (vol=0.015); +asta_izq_dorso_4 (vol=0.015); +asta_izq_frente_0 (vol=0.015); +asta_izq_frente_1 (vol=0.015); +asta_izq_frente_2 (vol=0.015); +asta_izq_frente_3 (vol=0.015); +asta_izq_frente_4 (vol=0.015); +atico (vol=172.793); +bandera (vol=0.051); +base_der (vol=4.459); +base_izq (vol=4.459); +brazo_der (vol=0.052); +brazo_izq (vol=0.052); +busto_reclinado_0 (vol=0.247); +busto_reclinado_2 (vol=0.247); +cabeza_der (vol=0.076); +cabeza_izq (vol=0.076); +cabeza_reclinada_0 (vol=0.071); +cabeza_reclinada_2 (vol=0.071); +cornisa_baja (vol=17.084); +cornisa_vuelo (vol=23.800); +corona (vol=23.086); +denticulo_0 (vol=0.020); +denticulo_1 (vol=0.020); +denticulo_10 (vol=0.020); +denticulo_11 (vol=0.020); +denticulo_12 (vol=0.020); +denticulo_13 (vol=0.020); +denticulo_14 (vol=0.020); +denticulo_15 (vol=0.020); +denticulo_16 (vol=0.020); +denticulo_17 (vol=0.020); +denticulo_18 (vol=0.020); +denticulo_19 (vol=0.020); +denticulo_2 (vol=0.020); +denticulo_20 (vol=0.020); +denticulo_21 (vol=0.020); +denticulo_22 (vol=0.020); +denticulo_23 (vol=0.020); +denticulo_24 (vol=0.020); +denticulo_25 (vol=0.020); +denticulo_26 (vol=0.020); +denticulo_27 (vol=0.020); +denticulo_28 (vol=0.020); +denticulo_3 (vol=0.020); +denticulo_4 (vol=0.020); +denticulo_5 (vol=0.020); +denticulo_6 (vol=0.020); +denticulo_7 (vol=0.020); +denticulo_8 (vol=0.020); +denticulo_9 (vol=0.020); +dovela_0_0 (vol=0.102); +dovela_0_1 (vol=0.102); +dovela_0_10 (vol=0.102); +dovela_0_11 (vol=0.102); +dovela_0_12 (vol=0.102); +dovela_0_13 (vol=0.102); +dovela_0_14 (vol=0.102); +dovela_0_15 (vol=0.102); +dovela_0_16 (vol=0.102); +dovela_0_17 (vol=0.102); +dovela_0_18 (vol=0.102); +dovela_0_19 (vol=0.102); +dovela_0_2 (vol=0.102); +dovela_0_20 (vol=0.102); +dovela_0_3 (vol=0.102); +dovela_0_4 (vol=0.102); +dovela_0_5 (vol=0.102); +dovela_0_6 (vol=0.102); +dovela_0_7 (vol=0.102); +dovela_0_8 (vol=0.102); +dovela_0_9 (vol=0.102); +dovela_2_0 (vol=0.102); +dovela_2_1 (vol=0.102); +dovela_2_10 (vol=0.102); +dovela_2_11 (vol=0.102); +dovela_2_12 (vol=0.102); +dovela_2_13 (vol=0.102); +dovela_2_14 (vol=0.102); +dovela_2_15 (vol=0.102); +dovela_2_16 (vol=0.102); +dovela_2_17 (vol=0.102); +dovela_2_18 (vol=0.102); +dovela_2_19 (vol=0.102); +dovela_2_2 (vol=0.102); +dovela_2_20 (vol=0.102); +dovela_2_3 (vol=0.102); +dovela_2_4 (vol=0.102); +dovela_2_5 (vol=0.102); +dovela_2_6 (vol=0.102); +dovela_2_7 (vol=0.102); +dovela_2_8 (vol=0.102); +dovela_2_9 (vol=0.102); +escudo_der_dorso (vol=0.512); +escudo_der_frente (vol=0.512); +escudo_izq_dorso (vol=0.512); +escudo_izq_frente (vol=0.512); +escudo_superior (vol=0.501); +estandarte (vol=0.030); +figura_central_cabeza (vol=0.095); +figura_central_ropa (vol=1.179); +figura_central_torso (vol=0.336); +figura_reclinada_0 (vol=0.608); +figura_reclinada_2 (vol=0.608); +friso (vol=57.146); +imposta_der_0 (vol=3.915); +imposta_der_1 (vol=5.638); +imposta_der_2 (vol=3.725); +imposta_izq_0 (vol=3.915); +imposta_izq_1 (vol=5.638); +imposta_izq_2 (vol=3.725); +inscripcion (vol=0.110); +laurel_0_0 (vol=0.014); +laurel_0_1 (vol=0.014); +laurel_0_2 (vol=0.014); +laurel_0_3 (vol=0.014); +laurel_0_4 (vol=0.014); +laurel_0_5 (vol=0.014); +laurel_0_6 (vol=0.014); +laurel_0_7 (vol=0.014); +laurel_2_0 (vol=0.014); +laurel_2_1 (vol=0.014); +laurel_2_2 (vol=0.014); +laurel_2_3 (vol=0.014); +laurel_2_4 (vol=0.014); +laurel_2_5 (vol=0.014); +laurel_2_6 (vol=0.014); +laurel_2_7 (vol=0.014); +mamposteria (vol=614.149); +mensula_der (vol=0.892); +mensula_izq (vol=0.892); +moldura_alta (vol=13.405); +panel_der_dorso (vol=1.396); +panel_der_frente (vol=1.396); +panel_izq_dorso (vol=1.396); +panel_izq_frente (vol=1.396); +pedestal_der (vol=4.702); +pedestal_izq (vol=4.702); +pilastra_der_dorso (vol=3.975); +pilastra_der_frente (vol=3.975); +pilastra_izq_dorso (vol=3.975); +pilastra_izq_frente (vol=3.975); +pliegue_0_0 (vol=0.010); +pliegue_0_1 (vol=0.010); +pliegue_0_2 (vol=0.010); +pliegue_0_3 (vol=0.010); +pliegue_2_0 (vol=0.010); +pliegue_2_1 (vol=0.010); +pliegue_2_2 (vol=0.010); +pliegue_2_3 (vol=0.010); +plinto_grupo (vol=4.224); +pluma_0_0 (vol=0.018); +pluma_0_1 (vol=0.018); +pluma_0_2 (vol=0.018); +pluma_0_3 (vol=0.019); +pluma_0_4 (vol=0.021); +pluma_2_0 (vol=0.018); +pluma_2_1 (vol=0.018); +pluma_2_2 (vol=0.018); +pluma_2_3 (vol=0.019); +pluma_2_4 (vol=0.021); +relieve_cabeza_0 (vol=0.040); +relieve_cabeza_2 (vol=0.040); +relieve_cuerpo_0 (vol=0.184); +relieve_cuerpo_2 (vol=0.184); +resalto_6_05 (vol=2.046); +resalto_m6_05 (vol=2.046); +ropaje_der (vol=0.938); +ropaje_izq (vol=0.938); +sillar_der_0_0 (vol=4.777); +sillar_der_0_1 (vol=4.777); +sillar_der_10_0 (vol=4.777); +sillar_der_10_1 (vol=4.777); +sillar_der_1_0 (vol=4.777); +sillar_der_1_1 (vol=4.777); +sillar_der_2_0 (vol=4.777); +sillar_der_2_1 (vol=4.777); +sillar_der_3_0 (vol=4.777); +sillar_der_3_1 (vol=4.777); +sillar_der_4_0 (vol=4.777); +sillar_der_4_1 (vol=4.777); +sillar_der_5_0 (vol=4.777); +sillar_der_5_1 (vol=4.777); +sillar_der_6_0 (vol=4.777); +sillar_der_6_1 (vol=4.777); +sillar_der_7_0 (vol=4.777); +sillar_der_7_1 (vol=4.777); +sillar_der_8_0 (vol=4.777); +sillar_der_8_1 (vol=4.777); +sillar_der_9_0 (vol=4.777); +sillar_der_9_1 (vol=4.777); +sillar_izq_0_0 (vol=4.777); +sillar_izq_0_1 (vol=4.777); +sillar_izq_10_0 (vol=4.777); +sillar_izq_10_1 (vol=4.777); +sillar_izq_1_0 (vol=4.777); +sillar_izq_1_1 (vol=4.777); +sillar_izq_2_0 (vol=4.777); +sillar_izq_2_1 (vol=4.777); +sillar_izq_3_0 (vol=4.777); +sillar_izq_3_1 (vol=4.777); +sillar_izq_4_0 (vol=4.777); +sillar_izq_4_1 (vol=4.777); +sillar_izq_5_0 (vol=4.777); +sillar_izq_5_1 (vol=4.777); +sillar_izq_6_0 (vol=4.777); +sillar_izq_6_1 (vol=4.777); +sillar_izq_7_0 (vol=4.777); +sillar_izq_7_1 (vol=4.777); +sillar_izq_8_0 (vol=4.777); +sillar_izq_8_1 (vol=4.777); +sillar_izq_9_0 (vol=4.777); +sillar_izq_9_1 (vol=4.777); +torso_der (vol=0.288); +torso_izq (vol=0.288); +zocalo_der (vol=12.285); +zocalo_izq (vol=12.285)
