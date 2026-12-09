@@ -10,6 +10,7 @@ export const ESTUDIOS=Object.freeze([
  estudio('arzobispal','Palacio Arzobispal','Palacios y edificios','palacio-arzobispal.html?anio=1889','Fachadas, patios y comparación moderna · 1772–2025'),
  estudio('san-francisco','Iglesia de San Francisco','Iglesias y patrimonio','san-francisco.html?anio=1889','Portada barroca, reforma y ceiba · 1772–1936'),
  estudio('teatro','Teatro Municipal','Palacios y edificios','teatro-municipal.html?anio=1889','Pórtico semicircular y sala histórica · 1881–1936'),
+ estudio('plaza-venezolano','Plaza de San Jacinto / El Venezolano','Plazas y ciudad','plaza-venezolano.html?anio=1936','Reloj de sol, estatua y mercado al aire libre · seis épocas 1772–1946'),
  estudio('plaza-bolivar','Plaza Mayor / Plaza Bolívar','Plazas y ciudad','plaza-bolivar.html?anio=1889','Mercado colonial y jardín con monumento ecuestre · 1772–1936'),
  estudio('el-silencio','Reurbanización El Silencio','Plazas y ciudad','el-silencio.html','Siete bloques de Villanueva y sus plazas · 1945'),
  estudio('manzanas','Generador de manzanas coloniales','Plazas y ciudad','manzana-colonial.html','Casas, patios y solares · geometría configurable'),

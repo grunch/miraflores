@@ -1,0 +1,59 @@
+{
+  "errores": [],
+  "informe": [
+    {
+      "anio": 1772,
+      "triangulos": 26,
+      "llamadas": 3,
+      "ciudad": {
+        "triangulos": 12,
+        "mallas": 1
+      }
+    },
+    {
+      "anio": 1843,
+      "triangulos": 1794,
+      "llamadas": 9,
+      "ciudad": {
+        "triangulos": 466,
+        "mallas": 4
+      }
+    },
+    {
+      "anio": 1889,
+      "triangulos": 14274,
+      "llamadas": 19,
+      "ciudad": {
+        "triangulos": 6406,
+        "mallas": 9
+      }
+    },
+    {
+      "anio": 1911,
+      "triangulos": 5010,
+      "llamadas": 13,
+      "ciudad": {
+        "triangulos": 1434,
+        "mallas": 6
+      }
+    },
+    {
+      "anio": 1936,
+      "triangulos": 52242,
+      "llamadas": 21,
+      "ciudad": {
+        "triangulos": 12450,
+        "mallas": 10
+      }
+    },
+    {
+      "anio": 1946,
+      "triangulos": 56130,
+      "llamadas": 21,
+      "ciudad": {
+        "triangulos": 12882,
+        "mallas": 10
+      }
+    }
+  ]
+}
