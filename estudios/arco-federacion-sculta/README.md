@@ -31,7 +31,7 @@ Se representan vano de medio punto, dovelas, juntas de sillares, impostas, pilas
 
 Esculturas, relieves alados y heráldica son aproximaciones geométricas esquemáticas, sin fidelidad iconográfica. El reverso es una hipótesis simétrica. No se incluyen terreno, escalinata, entorno ni envejecimiento. La validación estricta es por pieza: no certifica que el conjunto superpuesto forme un único sólido imprimible.
 
-Sculta trabaja con Z vertical; el GLB convierte a Y vertical y conserva metros. Los GLB se generan localmente y siguen la regla general de exclusión de `.gitignore`. Para integrar en [grunch/caracas](https://github.com/grunch/caracas) faltan revisión histórica, ajuste al relieve, materiales, colisiones y reducción/agrupación de piezas.
+Sculta trabaja con Z vertical; el GLB convierte a Y vertical y conserva metros. El GLB original del arco está versionado como entregable; la exportación de prueba del visor se regenera localmente. Para integrar en [grunch/caracas](https://github.com/grunch/caracas) faltan revisión histórica, ajuste al relieve, materiales, colisiones y reducción/agrupación de piezas.
 
 ## Interpretación de rendimiento
 
