@@ -17,12 +17,13 @@ const dibujar=()=>render.render(escena,camara);
 control.addEventListener('change',dibujar);
 let modelo;
 function cambiar(anio){
+  const mismaEpoca=modelo?.etapa.anio===anio;
   if(modelo){escena.remove(modelo.plaza);const geos=new Set(),mats=new Set();modelo.plaza.traverse(o=>{if(o.geometry)geos.add(o.geometry);if(o.material)mats.add(o.material);});geos.forEach(g=>g.dispose());mats.forEach(m=>m.dispose());}
   modelo=crearPlazaVenezolano({anio,nivelDetalle:$('#detalle').value,estatua1889:$('#estatua1889').checked});escena.add(modelo.plaza);modelo.capas.mercado.visible=$('#mercado').checked;
   $('#estatua1889').disabled=anio!==1889;const e=modelo.etapa;for(const key of ['nombre','subtitulo','historia','certeza'])$('#'+key).textContent=e[key];$('#fecha').textContent=anio;
   document.querySelectorAll('[data-anio]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.anio)===anio)));
   document.title=`${e.nombre} · ${anio} · Estudio de Caracas`;
-  history.replaceState(null,'',`?anio=${anio}`);vista('perspectiva');
+  history.replaceState(null,'',`?anio=${anio}`);if(mismaEpoca)dibujar();else vista('perspectiva');
   window.estudioPlaza={...modelo,render,escena,camara,vista};
 }
 for(const anio of ANIOS_PLAZA){const b=document.createElement('button');b.dataset.anio=anio;b.innerHTML=`${anio}<small>${anio===2025?'ACTUAL':'MAPA'}</small>`;b.onclick=()=>cambiar(anio);$('#epocas').append(b);}
@@ -38,7 +39,7 @@ document.querySelectorAll('[data-vista]').forEach(b=>b.onclick=()=>vista(b.datas
 $('#detalle').onchange=()=>cambiar(modelo.etapa.anio);
 $('#mercado').onchange=e=>{modelo.capas.mercado.visible=e.target.checked;dibujar();};
 $('#estatua1889').onchange=()=>cambiar(modelo.etapa.anio);
-$('#exportar').onclick=async()=>{const b=$('#exportar');b.disabled=true;try{const data=await new GLTFExporter().parseAsync(modelo.plaza,{binary:true,onlyVisible:true});const url=URL.createObjectURL(new Blob([data],{type:'model/gltf-binary'}));const a=document.createElement('a');a.href=url;a.download=`plaza-venezolano-${modelo.etapa.anio}.glb`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}catch(e){b.textContent='Error al exportar; vuelve a intentar';console.error(e);}finally{b.disabled=false;}};
+$('#exportar').onclick=async()=>{const b=$('#exportar'),{plaza,etapa:{anio}}=modelo;b.disabled=true;try{const data=await new GLTFExporter().parseAsync(plaza,{binary:true,onlyVisible:true});const url=URL.createObjectURL(new Blob([data],{type:'model/gltf-binary'}));const a=document.createElement('a');a.href=url;a.download=`plaza-venezolano-${anio}.glb`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}catch(e){b.textContent='Error al exportar; vuelve a intentar';console.error(e);}finally{b.disabled=false;}};
 function ajustar(){const {width,height}=contenedor.getBoundingClientRect();render.setSize(width,height);camara.aspect=width/height;camara.zoom=Math.min(1,camara.aspect/1.05);camara.updateProjectionMatrix();dibujar();}
 new ResizeObserver(ajustar).observe(contenedor);
 const pedido=Number(new URLSearchParams(location.search).get('anio'));cambiar(ANIOS_PLAZA.includes(pedido)?pedido:1936);vista('perspectiva');ajustar();
